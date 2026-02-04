@@ -1,0 +1,218 @@
+[
+    {
+      "id": 860,
+      "name": "Akcija Global",
+      "slug": "akcija-global",
+      "description": "",
+      "parent": 0,
+      "count": 472
+    },
+    {
+      "id": 847,
+      "name": "Akcija i time deal",
+      "slug": "akcija-time-deal",
+      "description": "",
+      "parent": 0,
+      "count": 13
+    },
+    {
+      "id": 861,
+      "name": "Bestseller",
+      "slug": "bestseller",
+      "description": "",
+      "parent": 0,
+      "count": 213
+    },
+    {
+      "id": 855,
+      "name": "Bestsellers home",
+      "slug": "bestsellers-home",
+      "description": "",
+      "parent": 0,
+      "count": 32
+    },
+    {
+      "id": 839,
+      "name": "Cetkice i pribor akcija",
+      "slug": "cetkice-i-pribor-akcija",
+      "description": "",
+      "parent": 0,
+      "count": 2
+    },
+    {
+      "id": 840,
+      "name": "Cetkice i pribor bestseller",
+      "slug": "cetkice-i-pribor-bestseller",
+      "description": "",
+      "parent": 0,
+      "count": 1
+    },
+    {
+      "id": 841,
+      "name": "Cetkice i pribor novo",
+      "slug": "cetkice-i-pribor-novo",
+      "description": "",
+      "parent": 0,
+      "count": 8
+    },
+    {
+      "id": 842,
+      "name": "Cetkice i pribor trending",
+      "slug": "cetkice-i-pribor-trending",
+      "description": "",
+      "parent": 0,
+      "count": 1
+    },
+    {
+      "id": 477,
+      "name": "Nega lica akcija",
+      "slug": "nega-lica-akcija",
+      "description": "",
+      "parent": 0,
+      "count": 81
+    },
+    {
+      "id": 476,
+      "name": "Nega lica bestseller",
+      "slug": "nega-lica-bestseller",
+      "description": "",
+      "parent": 0,
+      "count": 176
+    },
+    {
+      "id": 478,
+      "name": "Nega lica novo",
+      "slug": "nega-lica-novo",
+      "description": "",
+      "parent": 0,
+      "count": 166
+    },
+    {
+      "id": 479,
+      "name": "Nega lica trending",
+      "slug": "nega-lica-trending",
+      "description": "",
+      "parent": 0,
+      "count": 54
+    },
+    {
+      "id": 831,
+      "name": "Nega tela kose akcija",
+      "slug": "nega-tela-kose-akcija",
+      "description": "",
+      "parent": 0,
+      "count": 7
+    },
+    {
+      "id": 832,
+      "name": "Nega tela kose bestseller",
+      "slug": "nega-tela-kose-bestseller",
+      "description": "",
+      "parent": 0,
+      "count": 11
+    },
+    {
+      "id": 833,
+      "name": "Nega tela kose novo",
+      "slug": "nega-tela-kose-novo",
+      "description": "",
+      "parent": 0,
+      "count": 58
+    },
+    {
+      "id": 834,
+      "name": "Nega tela kose trending",
+      "slug": "nega-tela-kose-trending",
+      "description": "",
+      "parent": 0,
+      "count": 19
+    },
+    {
+      "id": 1281,
+      "name": "NEW HOME",
+      "slug": "new-home",
+      "description": "",
+      "parent": 0,
+      "count": 54
+    },
+    {
+      "id": 859,
+      "name": "Novo home",
+      "slug": "novo-home",
+      "description": "",
+      "parent": 0,
+      "count": 303
+    },
+    {
+      "id": 844,
+      "name": "Setovi mini pakovanja akcija",
+      "slug": "setovi-mini-pakovanja-akcija",
+      "description": "",
+      "parent": 0,
+      "count": 35
+    },
+    {
+      "id": 843,
+      "name": "Setovi mini pakovanja bestseller",
+      "slug": "setovi-mini-pakovanja-bestseller",
+      "description": "",
+      "parent": 0,
+      "count": 3
+    },
+    {
+      "id": 845,
+      "name": "Setovi mini pakovanja novo",
+      "slug": "setovi-mini-pakovanja-novo",
+      "description": "",
+      "parent": 0,
+      "count": 16
+    },
+    {
+      "id": 846,
+      "name": "Setovi mini pakovanja trending",
+      "slug": "setovi-mini-pakovanja-trending",
+      "description": "",
+      "parent": 0,
+      "count": 2
+    },
+    {
+      "id": 835,
+      "name": "Sminka akcija",
+      "slug": "sminka-akcija",
+      "description": "",
+      "parent": 0,
+      "count": 232
+    },
+    {
+      "id": 836,
+      "name": "Sminka bestseller",
+      "slug": "sminka-bestseller",
+      "description": "",
+      "parent": 0,
+      "count": 93
+    },
+    {
+      "id": 837,
+      "name": "Sminka novo",
+      "slug": "sminka-novo",
+      "description": "",
+      "parent": 0,
+      "count": 133
+    },
+    {
+      "id": 838,
+      "name": "Sminka trending",
+      "slug": "sminka-trending",
+      "description": "",
+      "parent": 0,
+      "count": 72
+    },
+    {
+      "id": 32,
+      "name": "Trending",
+      "slug": "trending",
+      "description": "",
+      "parent": 0,
+      "count": 148
+    }
+  ]

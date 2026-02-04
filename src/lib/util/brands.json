@@ -1,0 +1,2291 @@
+[
+    {
+      "id": 377,
+      "name": "A&#8217;pieu",
+      "slug": "apieu",
+      "description": "A&#8217;PIEU je korejski brend poznat po pristupačnoj, ali kvalitetnoj šminki koja je bazirana na jednostavnim, ali efikasnim sastojcima. Brend se ističe po tome što kombinuje prirodnu negu sa šminkom, pružajući proizvode koji nisu samo dekorativni, već i neguju kožu. A&#8217;PIEU je popularan zbog svog pristupa šminkanju, koji uključuje proizvode za sve uzraste, sa naglaskom na svež, prirodan izgled.\r\n\r\nNjihova filozofija se temelji na upotrebi jednostavnih, ali efikasnih sastojaka koji su pogodna i za osetljivu kožu. U ponudi brenda nalaze se razni proizvodi poput pudera, ruževa, korektora i rumenila, koji su popularni zbog svoje dugotrajnosti i kompaktnog pakovanja. Pored toga, A&#8217;PIEU je poznat po tome što ne koristi štetne sastojke kao što su parabeni i sulfati, što čini njihove proizvode pogodnim za svakodnevnu upotrebu.",
+      "parent": 0,
+      "count": 17,
+      "image": {
+        "id": 1072,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/apieu.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/apieu.png",
+        "srcset": "",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "name": "apieu",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/apieu/"
+    },
+    {
+      "id": 35,
+      "name": "Abib",
+      "slug": "abib",
+      "description": "Abib je korejski brend koji se fokusira na negu kože sa prirodnim sastojcima i inovativnim formulacijama. Njihova filozofija je jednostavna – stvarati proizvode koji su nežni prema koži, efikasni i lako se uklapaju u svakodnevnu rutinu. Abib se ponosi minimalizmom u formulama, koristeći pažljivo odabrane biljke i prirodne ekstrakte za postizanje maksimalnih rezultata bez iritacija.\r\n\r\nBrend se posebno ističe posvećenošću hidrataciji i zaštiti kože od spoljnih uticaja, kao i korišćenjem tehnologija koje omogućavaju efikasnu, ali nežnu negu. Abib je savršen izbor za sve koji žele visokokvalitetne proizvode za negu kože koji čine razliku.",
+      "parent": 0,
+      "count": 41,
+      "image": {
+        "id": 527,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/abib.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/abib-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/abib.png 900w, https://kbeauty.rs/wp-content/uploads/2025/01/abib-300x100.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/abib-768x256.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/abib-600x200.png 600w",
+        "sizes": "(max-width: 900px) 100vw, 900px",
+        "name": "abib",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/abib/"
+    },
+    {
+      "id": 376,
+      "name": "Aestura",
+      "slug": "aestura",
+      "description": "Aestura je korejski dermokozmetički brend koji se fokusira na pružanje dugotrajne lepote kroz farmaceutsko nasleđe. Kao brend koji je najviše preporučivan od strane dermatologa u Koreji, Aestura kombinuje farmaceutsko znanje sa savremenom dermatološkom naukom kako bi rešio probleme osetljive kože.\r\n\r\nBrend nudi širok asortiman proizvoda, uključujući kreme, serume i losione, sa naglaskom na prirodne sastojke i inovativne formule. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, veštačke mirise i mineralna ulja, što ih čini sigurnim za svakodnevnu upotrebu.\r\n\r\nAestura se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 2,
+      "image": {
+        "id": 1071,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA.png 2560w, https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA-1000x162.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA-300x49.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA-1024x166.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA-768x124.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA-1536x248.png 1536w, https://kbeauty.rs/wp-content/uploads/2025/01/AESTURA-2048x331.png 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "name": "AESTURA",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/aestura/"
+    },
+    {
+      "id": 912,
+      "name": "AMUSE",
+      "slug": "amuse",
+      "description": "AMUSE je korejski brend koji se ističe u svetu lepote kroz svoju posvećenost čistim, veganskim i održivim proizvodima za negu kože i šminku. Inspirisan životnim stilom i kulturom Seula, AMUSE teži da korisnicima pruži proizvode koji ne samo da neguju lepotu spolja, već i podstiču unutrašnju snagu. Asortiman brenda obuhvata razne proizvode, uključujući tečne ruževe, palete senki, pudere i balzame za usne. Svi proizvodi su pažljivo formulisani sa čistim sastojcima, bez štetnih hemikalija, i dolaze u ekološki prihvatljivom pakovanju. AMUSE ostaje posvećen pružanju visokokvalitetnih, čistih i održivih kozmetičkih proizvoda, omogućavajući korisnicima da se izraze kroz lepotu koja je u skladu sa njihovim vrednostima.",
+      "parent": 0,
+      "count": 10,
+      "image": {
+        "id": 11582,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/amuse.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/amuse.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/amuse.png 284w, https://kbeauty.rs/wp-content/uploads/2025/04/amuse-64x11.png 64w",
+        "sizes": "(max-width: 284px) 100vw, 284px",
+        "name": "amuse",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/amuse/"
+    },
+    {
+      "id": 374,
+      "name": "Anua",
+      "slug": "anua",
+      "description": "Anua je južnokorejski kozmetički brend poznat po veganskim proizvodima koji kombinuju prirodne sastojke za efikasnu i nežnu negu kože.\r\n\r\nNjihova filozofija naglašava važnost brige o sebi i balansiranog pristupa u postizanju zdrave i blistave kože.. Proizvodi su formulisani bez nepotrebnih dodataka, fokusirajući se na esencijalne sastojke kako bi pružili rešenja za različite probleme kože.\r\n\r\nJedan od ključnih sastojaka u Anua proizvodima je ekstrakt biljke Houttuynia cordata, poznat po antioksidativnim i antiinflamatornim svojstvima, koji pomaže u umirivanju kože i regulaciji sebuma, što ga čini idealnim za masnu i kožu sklonu aknama.\r\n\r\nBrend se takođe zalaže za etičke i održive prakse; svi proizvodi su cruelty-free i dolaze u ekološki prihvatljivoj ambalaži.",
+      "parent": 0,
+      "count": 58,
+      "image": {
+        "id": 1069,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/ANUA.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/ANUA-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/ANUA.png 619w, https://kbeauty.rs/wp-content/uploads/2025/01/ANUA-300x179.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/ANUA-600x358.png 600w",
+        "sizes": "(max-width: 619px) 100vw, 619px",
+        "name": "ANUA",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/anua/"
+    },
+    {
+      "id": 375,
+      "name": "APLB",
+      "slug": "aplb",
+      "description": "APLB je korejski kozmetički brend koji se vodi motom &#8220;dva je više od jednog&#8221; (A plus B), kombinujući pažljivo odabrane prirodne sastojke sa savremenom tehnologijom kako bi ponudio visokokvalitetne proizvode za negu kože, tela i kose. \r\n\r\nBrend posvećuje posebnu pažnju bezbednosti, primenjujući strogu kontrolu kvaliteta tokom proizvodnog procesa i koristeći najnežnije sastojke kako bi obezbedio efikasne rezultate bez iritacije kože.\r\n\r\nAPLB nudi širok spektar proizvoda prilagođenih različitim tipovima kože i problemima, uključujući linije za hidrataciju, anti-age negu i tretmane za akne.\r\n\r\nSvi proizvodi su u potpunosti proizvedeni u Koreji, što garantuje visok standard kvaliteta i pouzdanosti.",
+      "parent": 0,
+      "count": 16,
+      "image": {
+        "id": 1070,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/APLB.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/APLB-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/APLB.png 800w, https://kbeauty.rs/wp-content/uploads/2025/01/APLB-300x169.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/APLB-768x432.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/APLB-600x338.png 600w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "name": "APLB",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/aplb/"
+    },
+    {
+      "id": 378,
+      "name": "Aprilskin",
+      "slug": "aprilskin",
+      "description": "Aprilskin je korejski kozmetički brend poznat po svojoj posvećenosti prirodnim sastojcima i inovativnim proizvodima. Osnovan je u oktobru 2014. godine, a prvi put je stekao široku popularnost sa svojim Magic Snow Cushion proizvodom. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući kreme, serume, tonere i maskare, sa naglaskom na prirodne sastojke kao što su kalendula, AHA i drugi biljni ekstrakti. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, veštačke mirise i mineralna ulja, što ih čini sigurnim za svakodnevnu upotrebu. \r\n\r\nAprilskin se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 12,
+      "image": {
+        "id": 1073,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/aprilskin.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/aprilskin-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/aprilskin.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/01/aprilskin-1000x523.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/aprilskin-300x157.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/aprilskin-1024x536.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/aprilskin-768x402.png 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "aprilskin",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/aprilskin/"
+    },
+    {
+      "id": 471,
+      "name": "ARENCIA",
+      "slug": "arencia",
+      "description": "Arencia je korejski kozmetički brend posvećen stvaranju inovativnih rešenja za negu kože koristeći prirodne sastojke. Njihova filozofija se temelji na pružanju sveže i efikasne nege koja doprinosi zdravlju i blistavosti kože. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući čistače, serume, kreme i maske, sa naglaskom na ključne sastojke poput pirinča, meda, mugvorta i ginsenga. Njihovi proizvodi su veganski, cruelty-free i formulirani sa pažljivo odabranim prirodnim sastojcima, što ih čini sigurnim za svakodnevnu upotrebu. \r\n\r\nArencia se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 8,
+      "image": {
+        "id": 1074,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA-1024x1024.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/ARENCIA-100x100.png 100w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "ARENCIA",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/arencia/"
+    },
+    {
+      "id": 695,
+      "name": "Aromatica",
+      "slug": "aromatica",
+      "description": "Brend Aromatica je lider u industriji korejske prirodne kozmetike, specijalizovan za proizvode koji kombinuju efikasnost prirodnih sastojaka i najnovije tehnologije za negu kose i kože. Aromatica je poznata po tome što koristi eterična ulja i biljne ekstrakte, pružajući visoko kvalitetnu i sigurnu negu koja je pogodna za sve tipove kože i kose.\r\n\r\nProizvodi za kosu Aromatica uključuju šampone, regeneratora, maske i tretmane koji pomažu u hidrataciji, jačanju i obnavljanju oštećene kose. Brend se fokusira na prirodne formule, bez agresivnih hemikalija, što ga čini idealnim za korisnike sa osetljivom kožom ili onima koji preferiraju održavanje zdravlja kose korišćenjem samo najčišćih sastojaka. Aromatica proizvodi koriste biljne i eterične ekstrakte poput lavande, ruzmarina, i čajevca, koji ne samo da neguju kosu, već pružaju i umirujući miris.\r\n\r\nOsim proizvoda za kosu, Aromatica nudi i širok spektar proizvoda za negu kože, uključujući hranljive serume, kreme i tonere. Svi proizvodi ovog brenda posvećeni su održivosti i ekološkoj odgovornosti, sa minimalnim uticajem na životnu sredinu.\r\n\r\nZa ljubitelje prirodnih proizvoda, Aromatica je brend koji pruža visoke standarde u nezi, sa naglaskom na prirodne, sigurne i efikasne formule. Ako želite da unapredite zdravlje svoje kose i kože uz pomoć prirodnih sastojaka, Aromatica je savršen izbor za vas.",
+      "parent": 0,
+      "count": 24,
+      "image": {
+        "id": 5946,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/02/Aromatica.jpeg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/02/Aromatica.jpeg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/02/Aromatica.jpeg 170w, https://kbeauty.rs/wp-content/uploads/2025/02/Aromatica-150x150.jpeg 150w, https://kbeauty.rs/wp-content/uploads/2025/02/Aromatica-50x50.jpeg 50w, https://kbeauty.rs/wp-content/uploads/2025/02/Aromatica-100x100.jpeg 100w",
+        "sizes": "(max-width: 170px) 100vw, 170px",
+        "name": "Aromatica",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/aromatica/"
+    },
+    {
+      "id": 379,
+      "name": "Atopalm",
+      "slug": "atopalm",
+      "description": "Atopalm je korejski kozmetički brend specijalizovan za negu osetljive i suve kože. Osnovan 2000. godine, brend je poznat po svojoj patentiranoj MLE® (Multi-Lamellar Emulsion) tehnologiji, koja efikasno obnavlja i štiti kožnu barijeru. \r\n\r\nAtopalm nudi širok asortiman proizvoda, uključujući kreme, serume, tonere i proizvode za negu beba, sa naglaskom na prirodne sastojke i inovativne formule. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, veštačke mirise i mineralna ulja, što ih čini sigurnim za svakodnevnu upotrebu. \r\n\r\nBrend se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 6,
+      "image": {
+        "id": 1075,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/ATOPALM.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/ATOPALM.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/ATOPALM.png 225w, https://kbeauty.rs/wp-content/uploads/2025/01/ATOPALM-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/01/ATOPALM-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/ATOPALM-50x50.png 50w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "ATOPALM",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/atopalm/"
+    },
+    {
+      "id": 380,
+      "name": "Axis-Y",
+      "slug": "axis-y",
+      "description": "Axis-Y je korejski kozmetički brend posvećen &#8220;klimatski inspirisanoj&#8221; nezi kože. Njihova filozofija se bazira na stvaranju proizvoda koji su prilagođeni različitim klimatskim uslovima i potrebama kože, pružajući optimalnu negu u svim okolnostima. Brend se ističe svojom posvećenošću prirodnim i efikasnim sastojcima, sa naglaskom na naučno istraživanje i inovacije u formulacijama.\r\n\r\nAxis-Y proizvodi, koji uključuju serume, kreme, sunčane kreme i ampule, veganski su, cruelty-free, i ne sadrže parabene, veštačke mirise i mineralna ulja. Ovaj brend se fokusira na stvaranje proizvoda koji pomažu u obnavljanju i zaštiti kožne barijere, nudeći siguran i efikasan način za svakodnevnu negu.\r\n\r\nNjihovi proizvodi su prikladni za sve tipove kože, uključujući osetljivu kožu, a cilju da pruže dugoročne koristi za zdravlje kože.",
+      "parent": 0,
+      "count": 20,
+      "image": {
+        "id": 1076,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/AXIS-Y.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/AXIS-Y-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/AXIS-Y.png 900w, https://kbeauty.rs/wp-content/uploads/2025/01/AXIS-Y-300x100.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/AXIS-Y-768x256.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/AXIS-Y-600x200.png 600w",
+        "sizes": "(max-width: 900px) 100vw, 900px",
+        "name": "AXIS-Y",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/axis-y/"
+    },
+    {
+      "id": 711,
+      "name": "Banila co",
+      "slug": "banila-co",
+      "description": "Banila Co. je vodeći korejski brend u industriji kozmetike, poznat po svojim inovativnim i efikasnim proizvodima koji se fokusiraju na poboljšanje zdravlja kože. Sa jakim naglaskom na jednostavnost, kvalitete i naučne tehnologije, Banila Co. je stekao ogromnu popularnost među ljubiteljima korejske kozmetike širom sveta.\r\n\r\nBrend je najpoznatiji po svojoj liniji Clean It Zero – luksuznim balzamima za čišćenje lica koji efikasno uklanjaju šminku i nečistoće, ostavljajući kožu hidriranom i čistom. Banila Co. proizvodi uključuju različite gelove za čišćenje, tonike, kreme i serume koji odgovaraju svim tipovima kože i različitim potrebama. Njihovi proizvodi su često obogaćeni prirodnim sastojcima poput ekstrakata biljaka i vitamina koji pružaju dugoročne rezultate.\r\n\r\nBanila Co. se izdvaja visokim kvalitetom, koristeći pažljivo odabrane sastojke koji su bezbedni za kožu i daju brze rezultate. Proizvodi su jednostavni za upotrebu, idealni za svakodnevnu negu, a prilagođeni su svim tipovima kože. Brend je poznat po inovacijama koje unosi u korejsku kozmetiku, nudeći moderna rešenja za negu kože.",
+      "parent": 0,
+      "count": 4,
+      "image": {
+        "id": 6062,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/02/Banila.webp",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/02/Banila-300x300.webp",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/02/Banila.webp 800w, https://kbeauty.rs/wp-content/uploads/2025/02/Banila-300x169.webp 300w, https://kbeauty.rs/wp-content/uploads/2025/02/Banila-768x432.webp 768w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "name": "Banila",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/banila-co/"
+    },
+    {
+      "id": 381,
+      "name": "Beauty of Joseon",
+      "slug": "beauty-of-joseon",
+      "description": "Beauty of Joseon je korejski brend za negu kože koji modernizuje drevne beauty tajne žena iz perioda dinastije Joseon. Njihova filozofija se zasniva na korišćenju tradicionalnih korejskih sastojaka, poznatih kao hanbang, poput ginsenga, meda i pirinča, koji su vekovima cenjeni zbog svojih blagotvornih efekata na kožu.\r\n\r\nBrend je inspirisan knjigom &#8220;Gyuhap Chongseo&#8221; iz 1809. godine, koja sadrži savete za poboljšanje života žena, uključujući i negu kože. Beauty of Joseon kombinuje ove tradicionalne recepte sa savremenim formulacijama kako bi pružio efikasne i nežne proizvode za različite tipove kože.\r\n\r\nKao cruelty-free brend, Beauty of Joseon razvija sve svoje proizvode bez testiranja na životinjama, verujući da zdrave navike nege kože, u kombinaciji sa tradicionalnim ritualima, mogu obogatiti svakodnevni život.",
+      "parent": 0,
+      "count": 25,
+      "image": {
+        "id": 1077,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon.png 1080w, https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon-1024x1024.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/Beauty-of-Joseon-100x100.png 100w",
+        "sizes": "(max-width: 1080px) 100vw, 1080px",
+        "name": "Beauty of Joseon",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/beauty-of-joseon/"
+    },
+    {
+      "id": 1120,
+      "name": "Belif",
+      "slug": "belif",
+      "description": "belif je južnokorejski herbal derma brend osnovan 2010. godine pod okriljem LG H&amp;H, poznat po jedinstvenoj kombinaciji starih apotekarskih recepata i moderne dermatološke nauke. Fokusiran je na formulacije koje su 5‑free (bez parabena, sintetičkih boja i mirisa, mineralnih ulja i životinjskih sastojaka) , oslanjajući se na prirodne biljne ekstrakte kao što su centella asiatica, kalendula i kamilica. Proizvodi poput Aqua Bomb i Moisturizing Bomb osvojili su globalnu popularnost zbog svoje intenzivne hidratacije i blagosti prema osetljivoj koži, postavši referenca u clean beauty i K‑beauty zajednicama.",
+      "parent": 0,
+      "count": 4,
+      "image": {
+        "id": 17623,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/07/Belif.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/07/Belif-300x162.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/07/Belif.png 310w, https://kbeauty.rs/wp-content/uploads/2025/07/Belif-300x157.png 300w, https://kbeauty.rs/wp-content/uploads/2025/07/Belif-64x33.png 64w",
+        "sizes": "(max-width: 310px) 100vw, 310px",
+        "name": "Belif",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/belif/"
+    },
+    {
+      "id": 1245,
+      "name": "Beplain",
+      "slug": "beplain",
+      "description": "",
+      "parent": 0,
+      "count": 6,
+      "image": null,
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/beplain/"
+    },
+    {
+      "id": 382,
+      "name": "Biodance",
+      "slug": "biodance",
+      "description": "Biodance je korejski kozmetički brend posvećen stvaranju naučno potkrepljenih proizvoda za negu kože, sigurnih za sve tipove kože, bez kompromisa u pogledu sastojaka. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući kreme, serume, tonere i maske, sa naglaskom na prirodne sastojke i inovativne formule. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, veštačke mirise i mineralna ulja, što ih čini sigurnim za svakodnevnu upotrebu. \r\n\r\nBiodance se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 19,
+      "image": {
+        "id": 1078,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/biodance.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/biodance-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/biodance.png 900w, https://kbeauty.rs/wp-content/uploads/2025/01/biodance-300x100.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/biodance-768x256.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/biodance-600x200.png 600w",
+        "sizes": "(max-width: 900px) 100vw, 900px",
+        "name": "biodance",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/biodance/"
+    },
+    {
+      "id": 1288,
+      "name": "BIOHEAL BOH",
+      "slug": "bioheal-boh",
+      "description": "Bioheal Boh je korejski dermokozmetički brend koji kombinuje naučno potvrđene sastojke i napredne tehnologije za jačanje barijere kože i poboljšanje njenog overall stanja. Formule su razvijene tako da obezbede visoku toleranciju, intenzivnu hidrataciju i dugotrajnu stabilnost aktivnih sastojaka. Brend je prepoznatljiv po efikasnim kompleksima koji ciljaju znakove starenja, neujednačen ton i osetljivost kože. Bioheal Boh nudi pristup nezi koji povezuje stručnost, jednostavnost i vidljive rezultate.",
+      "parent": 0,
+      "count": 5,
+      "image": {
+        "id": 28105,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH.png 1563w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-1024x1024.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-1536x1536.png 1536w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/12/BIOHEAL-BOH-64x64.png 64w",
+        "sizes": "(max-width: 1563px) 100vw, 1563px",
+        "name": "BIOHEAL BOH",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/bioheal-boh/"
+    },
+    {
+      "id": 1292,
+      "name": "by juccy",
+      "slug": "by-juccy",
+      "description": "By Juccy je korejski brend fokusiran na modernu, zabavnu i svakodnevno nosivu šminku, kreiranu da naglasi prirodnu svežinu i jedinstveni stil. Njihov pristup kombinuje lagane, prijatne formule i izražene boje koje se lako blendaju i prilagođavaju različitim makeup lookovima. Brend je prepoznatljiv po pristupačnom, youthful estetskom identitetu i inovativnim teksturama koje pružaju efektan, ali nenametljiv finiš. By Juccy donosi šminku koja je jednostavna za korišćenje, vizuelno privlačna i kreirana za kreativno izražavanje.",
+      "parent": 0,
+      "count": 1,
+      "image": {
+        "id": 28109,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/by-juccy.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/by-juccy.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/by-juccy.png 107w, https://kbeauty.rs/wp-content/uploads/2025/12/by-juccy-64x18.png 64w",
+        "sizes": "(max-width: 107px) 100vw, 107px",
+        "name": "by juccy",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/by-juccy/"
+    },
+    {
+      "id": 383,
+      "name": "Celimax",
+      "slug": "celimax",
+      "description": "Celimax je korejski kozmetički brend posvećen pružanju efikasnih rešenja za negu kože kroz upotrebu prirodnih sastojaka i naučno potkrepljenih formulacija. Njihova filozofija se zasniva na transparentnosti i iskrenosti, pružajući korisnicima jasne informacije o sastojcima i efektima svojih proizvoda. \r\n\r\nBrend nudi širok spektar proizvoda prilagođenih različitim tipovima kože i potrebama, uključujući serume, tonike i kreme. Celimax je poznat po korišćenju sastojaka poput ekstrakta nonija, koji je bogat antioksidansima i pomaže u hidrataciji i revitalizaciji kože, kao i ekstrakta biljke Houttuynia cordata, poznatog po umirujućim i antiinflamatornim svojstvima. \r\n\r\nPosvećenost kvalitetu i efikasnosti čini Celimax pouzdanim izborom za one koji traže proizvode koji kombinuju prirodne sastojke sa savremenom tehnologijom nege kože.",
+      "parent": 0,
+      "count": 12,
+      "image": {
+        "id": 1079,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX-600x600.png 600w, https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/CELIMAX-100x100.png 100w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "name": "CELIMAX",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/celimax/"
+    },
+    {
+      "id": 384,
+      "name": "Colorgram",
+      "slug": "colorgram",
+      "description": "Colorgram je korejski brend šminke poznat po visokokvalitetnim i pristupačnim proizvodima sa šarenim pakovanjima, koji omogućavaju korisnicima da kreiraju moderne i trendi izgled. Ime brenda znači &#8220;jedinica (gram) za kreiranje vlastite boje&#8221;, što odražava njegovu filozofiju podsticanja kreativnog izraza kroz šminku. \r\n\r\nBrend je posvećen stvaranju proizvoda koji omogućavaju korisnicima da izraze svoju kreativnost i individualnost kroz šminku, nudeći proizvode koji su i funkcionalni i zabavni za upotrebu.",
+      "parent": 0,
+      "count": 23,
+      "image": {
+        "id": 1080,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Colorgram.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Colorgram-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Colorgram.png 585w, https://kbeauty.rs/wp-content/uploads/2025/01/Colorgram-300x205.png 300w",
+        "sizes": "(max-width: 585px) 100vw, 585px",
+        "name": "Colorgram",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/colorgram/"
+    },
+    {
+      "id": 1289,
+      "name": "coringco",
+      "slug": "coringco",
+      "description": "Coringco je korejski brend koji se fokusira na inovativnu i praktičnu dekorativnu kozmetiku, sa posebnim naglaskom na isticanju prirodne lepote. Njihov pristup kombinuje moderne teksture, intenzivne pigmente i formule koje su jednostavne za korišćenje u svakodnevnoj rutini. Brend je poznat po živopisnim bojama, kompaktnim formatima i proizvodima koji pružaju čist, svež i dugotrajan finiš. Coringco donosi pristupačnu, zabavnu i efektivnu šminku koja naglašava individualni stil.",
+      "parent": 0,
+      "count": 12,
+      "image": {
+        "id": 28106,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/CORINGCO.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/CORINGCO.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/CORINGCO.png 200w, https://kbeauty.rs/wp-content/uploads/2025/12/CORINGCO-64x26.png 64w",
+        "sizes": "(max-width: 200px) 100vw, 200px",
+        "name": "CORINGCO",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/coringco/"
+    },
+    {
+      "id": 385,
+      "name": "Cos De BAHA",
+      "slug": "cos-de-baha",
+      "description": "Cos De BAHA je korejski kozmetički brend osnovan 2019. godine, posvećen pružanju visokopotentnih proizvoda za negu kože koji efikasno održavaju i poboljšavaju zdravlje kože. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući serume, tonere i kreme, sa naglaskom na prirodne sastojke i inovativne formule. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, veštačke mirise i mineralna ulja, što ih čini sigurnim za svakodnevnu upotrebu. \r\n\r\nCos De BAHA se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 8,
+      "image": {
+        "id": 1081,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Cos_De_Baha.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Cos_De_Baha-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Cos_De_Baha.png 1920w, https://kbeauty.rs/wp-content/uploads/2025/01/Cos_De_Baha-1000x458.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Cos_De_Baha-300x138.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Cos_De_Baha-1024x469.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Cos_De_Baha-768x352.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Cos_De_Baha-1536x704.png 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "name": "Cos_De_Baha",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/cos-de-baha/"
+    },
+    {
+      "id": 386,
+      "name": "Cosrx",
+      "slug": "cosrx",
+      "description": "Cosrx je korejski kozmetički brend poznat po svojoj efikasnosti i jednostavnim, ali visokokvalitetnim proizvodima za negu kože. Osnovan 2013. godine, Cosrx je postao popularan zahvaljujući svojoj posvećenosti stvaranju proizvoda koji koriste minimalan broj sastojaka, ali sa maksimalnim učinkom, što ih čini idealnim za osetljivu kožu.\r\n\r\nBrend nudi širok spektar proizvoda, uključujući serume, tonere, maske i kreme, sa naglaskom na upotrebi sastojaka kao što su AHA, BHA, niacinamid, propolis i drugi biljni ekstrakti. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, sulfate ili veštačke mirise.\r\n\r\nCosrx je prepoznat po svojoj jednostavnoj, ali efikasnoj formuli koja pomaže u rešavanju problema sa kožom kao što su akne, suvoća i nepravilnosti. Takođe, brend se ističe svojom posvećenostšću naučnoj i dermatološkoj istraživačkoj osnovi.",
+      "parent": 0,
+      "count": 56,
+      "image": {
+        "id": 1082,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/cosrx.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/cosrx-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/cosrx.png 1920w, https://kbeauty.rs/wp-content/uploads/2025/01/cosrx-1000x271.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/cosrx-300x81.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/cosrx-1024x277.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/cosrx-768x208.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/cosrx-1536x416.png 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "name": "cosrx",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/cosrx/"
+    },
+    {
+      "id": 1308,
+      "name": "CP-1",
+      "slug": "cp-1",
+      "description": "Cp-1 je korejski brend profesionalne nege kose koji se fokusira na oporavak oštećene, suve i hemijski tretirane kose kroz visokoefikasne formule inspirisane salonskom negom. Brend kombinuje proteine, aminokiseline i hranljive sastojke kako bi ojačao strukturu dlake, poboljšao elastičnost i vratio prirodan sjaj kose. Cp-1 je prepoznat po pristupu koji spaja intenzivnu regeneraciju i praktičnost, nudeći rešenja prilagođena svakodnevnoj kućnoj rutini. Zahvaljujući balansu između performansi i pristupačnosti, Cp-1 se pozicionira kao pouzdan K-beauty hair care brend za vidljivo zdraviju i negovaniju kosu.",
+      "parent": 0,
+      "count": 9,
+      "image": {
+        "id": 28445,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/CP-1-logo-300x300-1.jpg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/CP-1-logo-300x300-1.jpg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/CP-1-logo-300x300-1.jpg 300w, https://kbeauty.rs/wp-content/uploads/2025/12/CP-1-logo-300x300-1-150x150.jpg 150w, https://kbeauty.rs/wp-content/uploads/2025/12/CP-1-logo-300x300-1-50x50.jpg 50w, https://kbeauty.rs/wp-content/uploads/2025/12/CP-1-logo-300x300-1-100x100.jpg 100w, https://kbeauty.rs/wp-content/uploads/2025/12/CP-1-logo-300x300-1-64x64.jpg 64w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "name": "CP-1-logo-300&#215;300",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/cp-1/"
+    },
+    {
+      "id": 866,
+      "name": "d&#8217;Alba",
+      "slug": "dalba",
+      "description": "d&#8217;Alba je luksuzni korejski brend za negu kože koji kombinuje prirodne sastojke, kao što je ekstrakt belog tartufa, sa naprednim tehnologijama za efikasnu hidrataciju, anti-aging i zaštitu kože. Poznat po minimalnim formulama koje odgovaraju svim tipovima kože, uključujući osetljivu, d&#8217;Alba nudi proizvode poput seruma, tonika i krema koji pružaju duboku regeneraciju i zaštitu od stresa i zagađenja. Brend je idealan za one koji žele luksuznu, prirodnu i efikasnu negu kože.",
+      "parent": 0,
+      "count": 10,
+      "image": {
+        "id": 10077,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/03/dalba.jpeg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/03/dalba-300x300.jpeg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/03/dalba.jpeg 1000w, https://kbeauty.rs/wp-content/uploads/2025/03/dalba-300x300.jpeg 300w, https://kbeauty.rs/wp-content/uploads/2025/03/dalba-150x150.jpeg 150w, https://kbeauty.rs/wp-content/uploads/2025/03/dalba-768x768.jpeg 768w, https://kbeauty.rs/wp-content/uploads/2025/03/dalba-50x50.jpeg 50w, https://kbeauty.rs/wp-content/uploads/2025/03/dalba-100x100.jpeg 100w, https://kbeauty.rs/wp-content/uploads/2025/03/dalba-64x64.jpeg 64w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "name": "dalba",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/dalba/"
+    },
+    {
+      "id": 873,
+      "name": "dear, klairs",
+      "slug": "dear-klairs",
+      "description": "Dear, Klairs je korejski brend koji se fokusira na jednostavne, ali efikasne proizvode za negu kože, sa naglaskom na prirodne sastojke i minimalizam. Poznat po tome što koristi blage, ali delotvorne formulacije, Dear, Klairs nudi proizvode koji pomažu u obnavljanju i umirivanju kože, smanjujući iritacije i crvenilo. Brend je specijalizovan za osetljivu kožu i nudi širok asortiman proizvoda kao što su serumi, tonici i hidratantne kreme.",
+      "parent": 0,
+      "count": 5,
+      "image": {
+        "id": 10132,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/03/dear-klairs.jpeg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/03/dear-klairs-300x300.jpeg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/03/dear-klairs.jpeg 450w, https://kbeauty.rs/wp-content/uploads/2025/03/dear-klairs-300x300.jpeg 300w, https://kbeauty.rs/wp-content/uploads/2025/03/dear-klairs-150x150.jpeg 150w, https://kbeauty.rs/wp-content/uploads/2025/03/dear-klairs-50x50.jpeg 50w, https://kbeauty.rs/wp-content/uploads/2025/03/dear-klairs-100x100.jpeg 100w, https://kbeauty.rs/wp-content/uploads/2025/03/dear-klairs-64x64.jpeg 64w",
+        "sizes": "(max-width: 450px) 100vw, 450px",
+        "name": "dear, klairs",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/dear-klairs/"
+    },
+    {
+      "id": 907,
+      "name": "DERMA:B",
+      "slug": "dermab",
+      "description": "Derma:B je južnokorejski brend za negu kože, poznat po svojoj naprednoj MLE® (Multi Lamellar Emulsion) tehnologiji, koja oponaša strukturu prirodne kožne barijere. Ova tehnologija omogućava duboku hidrataciju i jačanje zaštitne funkcije kože. Brend je posvećen pružanju blagih, ali efikasnih rešenja za negu kože, posebno formulisana za osetljivu i suvu kožu. Njihovi proizvodi su hipoalergeni i klinički dokazano pomažu u ublažavanju suvoće i svraba izazvanih suvom kožom. Derma:B se fokusira na održivu negu kože, kombinujući naučno utemeljene formulacije sa visokokvalitetnim sastojcima kako bi pružio optimalnu hidrataciju i zaštitu.​",
+      "parent": 0,
+      "count": 5,
+      "image": {
+        "id": 11537,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/images.jpeg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/images.jpeg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/images.jpeg 200w, https://kbeauty.rs/wp-content/uploads/2025/04/images-150x150.jpeg 150w, https://kbeauty.rs/wp-content/uploads/2025/04/images-50x50.jpeg 50w, https://kbeauty.rs/wp-content/uploads/2025/04/images-100x100.jpeg 100w, https://kbeauty.rs/wp-content/uploads/2025/04/images-64x64.jpeg 64w",
+        "sizes": "(max-width: 200px) 100vw, 200px",
+        "name": "images",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/dermab/"
+    },
+    {
+      "id": 387,
+      "name": "Dr.Althea",
+      "slug": "dr-althea",
+      "description": "Dr.Althea je korejski kozmetički brend posvećen razvoju proizvoda za negu kože koji koriste prirodne sastojke i naučno istraživanje kako bi pružili efikasnu i sigurnu negu za osetljivu kožu.\r\n\r\nBrend nudi širok asortiman proizvoda, uključujući kreme, serume, tonere i maske, sa naglaskom na upotrebi biljnih ekstrakata i inovativnih formula. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, sulfate ili veštačke mirise, što ih čini pogodnim za svakodnevnu upotrebu.\r\n\r\nDr.Althea se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 29,
+      "image": {
+        "id": 1083,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea.png 2560w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-1024x1024.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-1536x1536.png 1536w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-2048x2048.png 2048w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Althea-100x100.png 100w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "name": "Dr.Althea",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/dr-althea/"
+    },
+    {
+      "id": 388,
+      "name": "Dr.Ceuracle",
+      "slug": "dr-ceuracle",
+      "description": "Dr.Ceuracle je korejski kozmetički brend koji spaja prirodne sastojke sa dermatološkim znanjem i kliničkim podacima kako bi ponudio efikasna rešenja za negu kože. Ime brenda je kombinacija reči &#8220;cosmeceutical&#8221; i &#8220;miracle&#8221;, što odražava njihov pristup u spajanju nauke i prirode. \r\n\r\nBrend je osnovan 2000. godine od strane dr. Lee Ji Hama, sa ciljem da pruži proizvode koji kombinuju prirodne sastojke sa dermatološkim znanjem i kliničkim podacima. \r\n\r\nDr.Ceuracle nudi širok spektar proizvoda, uključujući esencije, serume, kreme i maske, koji su formulirani sa pažljivo odabranim prirodnim sastojcima kao što su ekstrakt zelenog čaja, propolis i vitamin C. Ovi proizvodi su dizajnirani da reše različite probleme kože, kao što su akne, starenje i hiperpigmentacija.\r\n\r\nBrend je poznat po tome što koristi inovativne tehnike kako bi obezbedio efikasnu isporuku hranljivih materija koži, a svi proizvodi su cruelty-free.",
+      "parent": 0,
+      "count": 13,
+      "image": {
+        "id": 1084,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Ceuracle.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Ceuracle.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Ceuracle.png 225w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Ceuracle-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Ceuracle-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Ceuracle-50x50.png 50w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "Dr.Ceuracle",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/dr-ceuracle/"
+    },
+    {
+      "id": 1310,
+      "name": "DR.G",
+      "slug": "dr-g",
+      "description": "Dr.G je korejski dermokozmetički brend razvijen uz dermatološku ekspertizu, sa fokusom na zdravlje, ravnotežu i otpornost kože. Brend kombinuje klinički pristup i pažljivo formulisane sastojke kako bi pružio efikasna, ali blaga rešenja za različite probleme kože. Posebnu pažnju posvećuje osetljivoj, problematičnoj i reaktivnoj koži, sa formulama koje jačaju barijeru i smanjuju iritacije. Dr.G je prepoznat po pouzdanim, dermatološki orijentisanim formulama namenjenim svakodnevnoj upotrebi.",
+      "parent": 0,
+      "count": 4,
+      "image": {
+        "id": 28450,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/DrG_logo_240x-1.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/DrG_logo_240x-1.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/DrG_logo_240x-1.png 240w, https://kbeauty.rs/wp-content/uploads/2025/12/DrG_logo_240x-1-64x31.png 64w",
+        "sizes": "(max-width: 240px) 100vw, 240px",
+        "name": "DrG_logo_240x (1)",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/dr-g/"
+    },
+    {
+      "id": 389,
+      "name": "Dr.Jart+",
+      "slug": "dr-jart",
+      "description": "Dr.Jart+ je korejski kozmetički brend koji je postao poznat po svojoj inovativnoj i efikasnoj nezi kože. Osnovan 2004. godine, brend se ističe razvojem proizvoda koji kombinuju naučno istraživanje sa naprednim formulacijama. Dr.Jart+ je prepoznat po svojim BB kremama, kao i drugim proizvodima koji koriste najnovije dermatološke tehnologije, kao što su ceramidi, peptidi, i niacinamid.\r\n\r\nBrend nudi širok asortiman proizvoda, uključujući kreme, tonere, serume, maske i sunčane kreme. Njihova filozofija je bazirana na pružanju sigurne i efikasne nege za sve tipove kože, uključujući osetljivu kožu. Proizvodi su veganski, cruelty-free, i ne sadrže parabene, sulfate ili veštačke mirise, što ih čini pogodnim za svakodnevnu upotrebu.\r\n\r\nDr.Jart+ je posebno popularan zbog svojih Cicapair i Ceramidin linija koje pomažu u obnavljanju kožne barijere i pružaju duboku hidrataciju.",
+      "parent": 0,
+      "count": 17,
+      "image": {
+        "id": 1085,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Jart_.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Jart_-300x238.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Jart_.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Jart_-300x71.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Jart_-768x183.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Jart_-600x143.png 600w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "name": "Dr.Jart+",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/dr-jart/"
+    },
+    {
+      "id": 390,
+      "name": "Dr.Melaxin",
+      "slug": "dr-melaxin",
+      "description": "Dr.Melaxin je korejski kozmetički brend posvećen usporavanju procesa starenja kože. Inspirisan vakcinama koje leče ljude, brend primenjuje praktičnu metodologiju za rešavanje problema starenja kože, uključujući melazmu, pigmentaciju, proširene pore i opuštenost kože. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući kreme, serume, tonere i maske, sa naglaskom na upotrebi prirodnih sastojaka i inovativnih formula. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, sulfate ili veštačke mirise, što ih čini pogodnim za svakodnevnu upotrebu. \r\n\r\nDr.Melaxin se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 3,
+      "image": {
+        "id": 1086,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Melaxin.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Melaxin.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Melaxin.png 225w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Melaxin-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Melaxin-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Dr.Melaxin-50x50.png 50w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "Dr.Melaxin",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/dr-melaxin/"
+    },
+    {
+      "id": 391,
+      "name": "Easydew",
+      "slug": "easydew",
+      "description": "Easydew je korejski derma-kozmetički brend osnovan 2006. godine od strane Daewoong Pharmaceutical, jednog od vodećih farmaceutskih preduzeća u Koreji. Brend je pionir u primeni dermatološke tehnologije u kozmetici, sa posebnim fokusom na upotrebu patentiranog sastojka DW-EGF (sh-Oligopeptide-1), koji pomaže u sintezi kolagena i poboljšava elastičnost kože, pružajući efekat učvršćivanja i smanjenja bora. \r\n\r\nEasydew nudi širok asortiman proizvoda, uključujući kreme, serume, tonere i maske, sa naglaskom na upotrebi prirodnih sastojaka i inovativnih formula. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, sulfate ili veštačke mirise, što ih čini pogodnim za svakodnevnu upotrebu. \r\n\r\nBrend je posebno poznat po svojim linijama Melatoning i DW-EGF, koje pomažu u obnavljanju kožne barijere, smanjenju hiperpigmentacije i pružanju duboke hidratacije. Easydew je osvojio Korejski &#8220;First Brand Award&#8221; deset uzastopnih godina, što potvrđuje njegovu reputaciju i poverenje potrošača.",
+      "parent": 0,
+      "count": 11,
+      "image": {
+        "id": 1087,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/EASYDEW.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/EASYDEW.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/EASYDEW.png 225w, https://kbeauty.rs/wp-content/uploads/2025/01/EASYDEW-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/01/EASYDEW-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/EASYDEW-50x50.png 50w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "EASYDEW",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/easydew/"
+    },
+    {
+      "id": 392,
+      "name": "Elizavecca",
+      "slug": "elizavecca",
+      "description": "Elizavecca je korejski kozmetički brend osnovan 2011. godine, poznat po inovativnim proizvodima i jedinstvenom pakovanju. Brend je stekao popularnost sa svojim bestsellerima kao što su Milky Piggy Bubble Clay Mask i Green Piggy Collagen Jella Pack. \r\n\r\nElizavecca nudi širok asortiman proizvoda, uključujući maske, kreme, serume i tonere, sa naglaskom na upotrebi prirodnih sastojaka i inovativnih formula. Njihovi proizvodi su veganski, cruelty-free i ne sadrže parabene, sulfate ili veštačke mirise, što ih čini pogodnim za svakodnevnu upotrebu. \r\n\r\nBrend je posebno poznat po svojim linijama Milky Piggy i Green Piggy, koje pomažu u obnavljanju kožne barijere, smanjenju hiperpigmentacije i pružanju duboke hidratacije. Elizavecca je osvojila poverenje potrošača širom sveta, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom.",
+      "parent": 0,
+      "count": 8,
+      "image": {
+        "id": 1088,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca-1024x1024.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/Elizavecca-100x100.png 100w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "Elizavecca",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/elizavecca/"
+    },
+    {
+      "id": 1278,
+      "name": "ELROEL",
+      "slug": "elroel",
+      "description": "Elroel je korejski brend šminke i kozmetike koji kombinuje eleganciju, inovaciju i negu kože u svojim formulacijama. Brend je osnovan sa idejom da šminka ne bude samo estetski proizvod, već i produžetak rutine nege, pružajući koži blistav i zdrav izgled. Njihove formule su obogaćene prirodnim ekstraktima i laganim teksturama koje omogućavaju koži da diše, dok dizajn proizvoda odražava luksuz i jednostavnost. Elroel se fokusira na multifunkcionalne proizvode poput cushion pudera i toniranih krema koji ujedinjuju zaštitu, pokrivenost i negu, čineći ih idealnim za svakodnevnu upotrebu i “glass skin” efekat.",
+      "parent": 0,
+      "count": 2,
+      "image": {
+        "id": 26738,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/ELROEL-1.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/ELROEL-1-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/ELROEL-1.png 455w, https://kbeauty.rs/wp-content/uploads/2025/11/ELROEL-1-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/11/ELROEL-1-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/11/ELROEL-1-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/11/ELROEL-1-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/11/ELROEL-1-64x64.png 64w",
+        "sizes": "(max-width: 455px) 100vw, 455px",
+        "name": "ELROEL",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/elroel/"
+    },
+    {
+      "id": 916,
+      "name": "EQQUALBERRY",
+      "slug": "eqqualberry",
+      "description": "EQQUALBERRY je korejski kozmetički brend koji slavi različitost i individualnost, pružajući pristupačna i nežna rešenja za negu kože namenjena svim tipovima kože i svim polovima. ​Naziv brenda &#8220;EQQUALBERRY&#8221; kombinuje reči &#8220;Equal&#8221; (jednakost), &#8220;Quest&#8221; (traga) i &#8220;Berry&#8221; (živahnost), odražavajući posvećenost brenda promovanju harmonije kroz poštovanje različitosti. Pakovanja proizvoda uključuju brajevo pismo sa spiskom sastojaka, čime se brend obraća i korisnicima sa oštećenjem vida.",
+      "parent": 0,
+      "count": 10,
+      "image": {
+        "id": 11586,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/eqqualberry.svg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/eqqualberry.svg",
+        "srcset": "",
+        "sizes": "(max-width: 390px) 100vw, 390px",
+        "name": "eqqualberry",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/eqqualberry/"
+    },
+    {
+      "id": 393,
+      "name": "Etude",
+      "slug": "etude",
+      "description": "Etude je korejski kozmetički brend poznat po svojoj zabavnoj i pristupačnoj ponudi proizvoda. Osnovan 1985. godine, Etude je deo Amorepacific grupe i specijalizovan je za dekorativnu kozmetiku. Naziv &#8220;Etude&#8221; na francuskom znači &#8220;studija&#8221;, što odražava brendovu posvećenost istraživanju i inovacijama u svetu lepote. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući:\r\nDekorativnu kozmetiku: ruževe, senke za oči, pudere i druge proizvode za šminkanje.\r\nNega kože: kreme, serume, tonere i maske sa naglaskom na prirodne sastojke i inovativne formule.\r\n\r\nEtude je poznat po svom zabavnom i šarenom pakovanju, što čini upotrebu njihovih proizvoda prijatnim iskustvom.",
+      "parent": 0,
+      "count": 19,
+      "image": {
+        "id": 1089,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Etude.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Etude-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Etude.png 2560w, https://kbeauty.rs/wp-content/uploads/2025/01/Etude-1000x563.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Etude-300x169.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Etude-1024x576.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Etude-768x432.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Etude-1536x864.png 1536w, https://kbeauty.rs/wp-content/uploads/2025/01/Etude-2048x1152.png 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "name": "Etude",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/etude/"
+    },
+    {
+      "id": 1290,
+      "name": "Farmstay",
+      "slug": "farmstay",
+      "description": "Farmstay je korejski brend koji se zasniva na upotrebi prirodnih sastojaka, nudeći pristupačnu i efikasnu negu kože za svakodnevnu upotrebu. Njihova filozofija kombinuje blage formule sa ekstraktima biljaka, voća i funkcionalnih kompleksa koji poboljšavaju hidrataciju, tonus i svežinu kože. Brend je prepoznatljiv po jednostavnim, ali pouzdanim formulacijama koje odgovaraju različitim tipovima kože, uključujući i osetljivu. Farmstay stavlja akcenat na korejsku skincare tradiciju, pružajući vidljive rezultate uz pristupačan pristup nezi.",
+      "parent": 0,
+      "count": 1,
+      "image": {
+        "id": 28107,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/Farmstay.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/Farmstay-300x116.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/Farmstay.png 574w, https://kbeauty.rs/wp-content/uploads/2025/12/Farmstay-300x61.png 300w, https://kbeauty.rs/wp-content/uploads/2025/12/Farmstay-64x13.png 64w",
+        "sizes": "(max-width: 574px) 100vw, 574px",
+        "name": "Farmstay",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/farmstay/"
+    },
+    {
+      "id": 1295,
+      "name": "FRANKLY",
+      "slug": "frankly",
+      "description": "Frankly je korejski brend koji se zasniva na jednostavnim, čistim i visokokvalitetnim formulama kreiranim za svakodnevnu, pouzdanu negu kože. Fokusira se na minimalizam i efikasnost, koristeći proverene sastojke koji pružaju hidrataciju, balans i vidljivo zdraviji izgled kože. Njihov pristup naglašava transparentnost, sigurnost i prijatne teksture koje odgovaraju i osetljivim tipovima kože. Frankly donosi rutinu nege koja je jasna, intuitivna i usmerena na stvarne rezultate.",
+      "parent": 0,
+      "count": 4,
+      "image": {
+        "id": 28112,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/FRANKLY_300x.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/FRANKLY_300x-300x235.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/FRANKLY_300x.png 867w, https://kbeauty.rs/wp-content/uploads/2025/12/FRANKLY_300x-300x81.png 300w, https://kbeauty.rs/wp-content/uploads/2025/12/FRANKLY_300x-768x208.png 768w, https://kbeauty.rs/wp-content/uploads/2025/12/FRANKLY_300x-64x17.png 64w",
+        "sizes": "(max-width: 867px) 100vw, 867px",
+        "name": "FRANKLY_300x",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/frankly/"
+    },
+    {
+      "id": 394,
+      "name": "Fwee",
+      "slug": "fwee",
+      "description": "Fwee je korejski brend šminke poznat po inovativnim proizvodima koji omogućavaju korisnicima da izraze svoju individualnost i raspoloženje. Brend je specijalizovan za svakodnevnu šminku, nudeći proizvode koji kombinuju funkcionalnost sa zabavnim i kreativnim dizajnom. \r\n\r\nJedan od najpoznatijih proizvoda brenda je Blurry Pudding Pot, mousse za usne i obraze sa jedinstvenom teksturom sličnom pudingu. Ovaj proizvod je stekao veliku popularnost na TikToku zbog svog glatkog mat finiša i sposobnosti da pruži difuzni, zamućeni izgled. Dostupan je u 30 nijansi, pokrivajući širok spektar boja, i može se naneti prstima ili silikonskom četkicom za usne. \r\n\r\nFwee je posvećen stvaranju proizvoda koji omogućavaju korisnicima da izraze svoju kreativnost i individualnost kroz šminku, nudeći proizvode koji su i funkcionalni i zabavni za upotrebu.",
+      "parent": 0,
+      "count": 61,
+      "image": {
+        "id": 1090,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/FWEE.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/FWEE-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/FWEE.png 480w, https://kbeauty.rs/wp-content/uploads/2025/01/FWEE-300x225.png 300w",
+        "sizes": "(max-width: 480px) 100vw, 480px",
+        "name": "FWEE",
+        "alt": ""
+      },
+      "review_count": 5,
+      "permalink": "https://kbeauty.rs/brend/fwee/"
+    },
+    {
+      "id": 1171,
+      "name": "goodal",
+      "slug": "goodal",
+      "description": "goodal je korejski brend koji nastoji da spoji „dobro“ i „za sve“ — njegovo ime dolazi od engleskih reči good i all. Brend koristi prirodne sastojke, naročito organske zeleni mandarine sa ostrva Jeju, u kombinaciji sa tradicionalnom fermentacijom i modernom naukom kako bi pružio nežnu, ali visoko funkcionalnu negu kože bez agresivnih hemikalija. Clean beauty princip je ključan za goodal — formule bez parabena, sulfata i veštačkih mirisa, osmišljene da budu pogodnije za osetljive tipove kože. Brend je pozicioniran kao „premium prirodna korejska nega kože“ koja je i pristupačna i visoko efikasna, ciljajući na kožu koja želi jasnoću, sjaj i balans bez kompromisa.",
+      "parent": 0,
+      "count": 2,
+      "image": {
+        "id": 22701,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/goodal.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/goodal.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/goodal.png 200w, https://kbeauty.rs/wp-content/uploads/2025/11/goodal-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/11/goodal-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/11/goodal-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/11/goodal-64x64.png 64w",
+        "sizes": "(max-width: 200px) 100vw, 200px",
+        "name": "goodal",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/goodal/"
+    },
+    {
+      "id": 709,
+      "name": "Growus",
+      "slug": "growus",
+      "description": "Growus je profesionalni kozmetički brend za negu kose koji se fokusira na pružanje trenutnih poboljšanja koristeći prirodne sastojke i profesionalnu tehnologiju. Brend je posvećen obnavljanju prirodne ravnoteže tela kroz sastojke bogate hranljivim materijama, potekle iz mora, izvora života. Njihova filozofija temelji se na talasoterapiji, terapijama koje koriste prirodne materijale iz mora, kao što su morska voda, alge, morski blato i obalske biljke, za lečenje i prevenciju. Proizvodi Growus-a uključuju šampone, tretmane i serume koji koriste prirodne sastojke poput morskog kolagena i himalajske ružičaste soli kako bi pružili hidrataciju, snagu i zdravlje kosi i skalpu. Kroz posvećenost prirodnim sastojcima i naprednoj tehnologiji, Growus nudi proizvode koji ne samo da neguju kosu, već i obnavljaju njenu prirodnu ravnotežu, poboljšavajući njen izgled i zdravlje.",
+      "parent": 0,
+      "count": 4,
+      "image": {
+        "id": 6679,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/02/Growus.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/02/Growus-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/02/Growus.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/02/Growus-1000x523.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/02/Growus-300x157.png 300w, https://kbeauty.rs/wp-content/uploads/2025/02/Growus-1024x536.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/02/Growus-768x402.png 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "Growus",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/growus/"
+    },
+    {
+      "id": 913,
+      "name": "HANDAIYAN",
+      "slug": "handaiyan",
+      "description": "HANDAIYAN je brend koji se ističe u svetu lepote kroz svoju posvećenost visokokvalitetnim, veganskim i cruelty-free proizvodima. Njihova ponuda obuhvata razne kozmetičke proizvode, sa posebnim akcentom na tečne mat ruževe koji pružaju dugotrajan efekat i otporni su na vodu. HANDAIYAN se ponosi svojim etičkim pristupom proizvodnji, osiguravajući da su svi proizvodi veganski i da nisu testirani na životinjama. Njihova misija je omogućiti korisnicima da izraze svoju jedinstvenu lepotu, uz poštovanje prema životnoj sredini i svim živim bićima. ​HANDAIYAN ostaje posvećen pružanju visokokvalitetnih kozmetičkih proizvoda koji ne samo da ističu lepotu korisnika, već i odražavaju brendovu posvećenost etici i održivosti.",
+      "parent": 0,
+      "count": 5,
+      "image": {
+        "id": 11583,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/handaiyan.jpg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/handaiyan-300x300.jpg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/handaiyan.jpg 600w, https://kbeauty.rs/wp-content/uploads/2025/04/handaiyan-300x300.jpg 300w, https://kbeauty.rs/wp-content/uploads/2025/04/handaiyan-150x150.jpg 150w, https://kbeauty.rs/wp-content/uploads/2025/04/handaiyan-50x50.jpg 50w, https://kbeauty.rs/wp-content/uploads/2025/04/handaiyan-100x100.jpg 100w, https://kbeauty.rs/wp-content/uploads/2025/04/handaiyan-64x64.jpg 64w",
+        "sizes": "(max-width: 600px) 100vw, 600px",
+        "name": "handaiyan",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/handaiyan/"
+    },
+    {
+      "id": 395,
+      "name": "Haruharu WONDER",
+      "slug": "haruharu-wonder",
+      "description": "Haruharu WONDER je korejski brend posvećen čistoj i održivoj nezi kože. Njihovi proizvodi sadrže najmanje 95% prirodnih sastojaka, sa naglaskom na fermentisani crni pirinač, koji je bogat antioksidansima i pomaže u borbi protiv starenja kože. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući tonere, serume, kreme i sunčane zaštite, koji su veganski, cruelty-free i ne sadrže štetne hemikalije.",
+      "parent": 0,
+      "count": 10,
+      "image": {
+        "id": 1091,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder-600x600.png 600w, https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/haruharuwonder-100x100.png 100w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "name": "haruharuwonder",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/haruharu-wonder/"
+    },
+    {
+      "id": 396,
+      "name": "Heimish",
+      "slug": "heimish",
+      "description": "Heimish je korejski kozmetički brend poznat po modernim i efikasnim proizvodima koji naglašavaju prirodnu lepotu korisnika. Njihova filozofija se temelji na jednostavnosti i funkcionalnosti, nudeći proizvode koji se lako integrišu u svakodnevnu rutinu nege kože i šminkanja, sa naglaskom na efikasnost i prirodnu lepotu korisnika.\r\n\r\nHeimish se ističe upotrebom prirodnih sastojaka i pažljivim formulacijama koje zadovoljavaju potrebe različitih tipova kože. Njihovi proizvodi su često veganski i cruelty-free, što odražava posvećenost brenda etičkim praksama.",
+      "parent": 0,
+      "count": 26,
+      "image": {
+        "id": 1092,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Heimish.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Heimish-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Heimish.png 912w, https://kbeauty.rs/wp-content/uploads/2025/01/Heimish-300x117.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Heimish-768x300.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Heimish-600x234.png 600w",
+        "sizes": "(max-width: 912px) 100vw, 912px",
+        "name": "Heimish",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/heimish/"
+    },
+    {
+      "id": 397,
+      "name": "Hince",
+      "slug": "hince",
+      "description": "Hince je korejski brend šminke poznat po proizvodima koji se fokusiraju na prirodnu lepotu i sofisticiran izgled. Brend se ističe svojim minimalističkim pristupom i pažnjom prema koži, pružajući proizvode koji odgovaraju različitim tonovima kože i omogućavaju postizanje elegantnih, ali suptilnih look-ova.\r\n\r\nHince je posvećen stvaranju šminke koja se lako nanosi i pruža dugotrajan efekat. Njihova filozofija je pružiti proizvode koji naglašavaju prirodnu lepotu korisnika, omogućavajući im da se osećaju samouvereno u svojoj koži. Pored toga, brend se ističe inovativnim formulama koje kombinuju funkcionalnost i estetiku, čineći šminkanje jednostavnim, ali efektivnim.\r\n\r\nBrend je postao popularan među ljubiteljima korejske kozmetike zahvaljujući svojoj posvećenosti kvalitetu i dugotrajnoj postojanosti proizvoda.",
+      "parent": 0,
+      "count": 43,
+      "image": {
+        "id": 1093,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Hince.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Hince.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Hince.png 225w, https://kbeauty.rs/wp-content/uploads/2025/01/Hince-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/01/Hince-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Hince-50x50.png 50w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "Hince",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/hince/"
+    },
+    {
+      "id": 398,
+      "name": "Holika Holika",
+      "slug": "holika-holika",
+      "description": "Holika Holika je korejski kozmetički brend poznat po širokoj paleti proizvoda za negu kože i šminku. Osnovan 2010. godine, brend je deo ENPRANI Co. Ltd, kompanije koju su osnovali Samsung i CJ Group. \r\n\r\nProizvodi i filozofija brenda:\r\nNega kože: Holika Holika nudi proizvode kao što su gelovi za umirenje sa 99% aloe vera, kreme sa ceramidima i tonici sa prirodnim sastojcima. \r\nŠminka: Brend je poznat po svojim ruževima, paletama senki i drugim proizvodima za šminkanje koji kombinuju funkcionalnost sa zabavnim dizajnom. \r\n\r\nHolika Holika se ističe inovativnim proizvodima koji zadovoljavaju potrebe različitih tipova kože i preferencija u šminkanju.",
+      "parent": 0,
+      "count": 13,
+      "image": {
+        "id": 1094,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika.png 2560w, https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika-1000x517.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika-300x155.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika-1024x529.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika-768x397.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika-1536x794.png 1536w, https://kbeauty.rs/wp-content/uploads/2025/01/Holika-Holika-2048x1058.png 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "name": "Holika Holika",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/holika-holika/"
+    },
+    {
+      "id": 979,
+      "name": "HOUSE OF HUR",
+      "slug": "house-of-hur",
+      "description": "House of Hur je korejski kozmetički brend koji kombinuje negu kože i šminku, fokusirajući se na minimalizam, inkluzivnost i etičke standarde. Osnovan od strane influenserke Sunny Dahye, brend spaja korejske kozmetičke tradicije sa savremenim pristupom, nudeći proizvode koji ističu prirodnu lepotu korisnika. Naziv brenda kombinuje reč &#8220;House&#8221; (kuća) kao simbol zajednice i &#8220;Hur&#8221;, što je kombinacija prezimena osnivačice i reči &#8220;Her&#8221;, simbolizujući ženstvenost i osnaživanje.Brend se ističe proizvodima koji kombinuju negu kože i šminku, koristeći visokokvalitetne sastojke poput Centella Asiatica, niacinamida, peptida i fermentisanih ekstrakata. Svi proizvodi su cruelty-free, veganski i bez štetnih sastojaka poput parabena, sulfata i alkohola.",
+      "parent": 0,
+      "count": 5,
+      "image": {
+        "id": 14160,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/05/New-Logo-pink.avif",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/05/New-Logo-pink.avif",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/05/New-Logo-pink.avif 100w, https://kbeauty.rs/wp-content/uploads/2025/05/New-Logo-pink-64x29.avif 64w",
+        "sizes": "(max-width: 100px) 100vw, 100px",
+        "name": "New-Logo-pink",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/house-of-hur/"
+    },
+    {
+      "id": 903,
+      "name": "HYAAH",
+      "slug": "hyaah",
+      "description": "HYAAH je korejski brend kozmetike posvećen pružanju visokokvalitetnih proizvoda za negu kože, kombinujući pažljivo odabrane sastojke sa inovativnim formulacijama. Njihova filozofija se zasniva na korišćenju blagih, ali efikasnih sastojaka koji odgovaraju različitim tipovima kože, uključujući i osetljivu. Proizvodi poput Licorice First Essence sadrže ekstrakt sladića poznat po svojim umirujućim i antiinflamatornim svojstvima, dok All-in-One Ectoin Lotion kombinuje ektoin, ceramide i skvalan za jačanje barijere kože i poboljšanje elastičnosti. HYAAH teži da obezbedi rešenja koja ne samo da poboljšavaju izgled kože, već i njeno opšte zdravlje, čineći je hidriranom, zaštićenom i blistavom.",
+      "parent": 0,
+      "count": 1,
+      "image": null,
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/hyaah/"
+    },
+    {
+      "id": 904,
+      "name": "I DEW CARE",
+      "slug": "i-dew-care",
+      "description": "I DEW CARE je korejski brend nege kože poznat po svojoj razigranoj estetici i efikasnim formulacijama. Filozofija brenda zasniva se na stvaranju skincare rutine koja je istovremeno delotvorna i zabavna, uz fokus na osvežavajuće teksture i jarke boje. Proizvodi su veganski i cruelty-free, formulisani da ciljaju različite potrebe kože – od hidratacije i osvetljavanja tena, do umirivanja i balansiranja. Kroz kombinaciju inovativnih sastojaka i privlačnog dizajna, I DEW CARE inspiriše svakodnevnu negu kože kao izraz samopouzdanja i dobrog raspoloženja.",
+      "parent": 0,
+      "count": 19,
+      "image": {
+        "id": 11534,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/i-dew-care.webp",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/i-dew-care-300x300.webp",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/i-dew-care.webp 1200w, https://kbeauty.rs/wp-content/uploads/2025/04/i-dew-care-300x157.webp 300w, https://kbeauty.rs/wp-content/uploads/2025/04/i-dew-care-1024x537.webp 1024w, https://kbeauty.rs/wp-content/uploads/2025/04/i-dew-care-768x403.webp 768w, https://kbeauty.rs/wp-content/uploads/2025/04/i-dew-care-1000x524.webp 1000w, https://kbeauty.rs/wp-content/uploads/2025/04/i-dew-care-64x34.webp 64w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "i dew care",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/i-dew-care/"
+    },
+    {
+      "id": 399,
+      "name": "I&#8217;m From",
+      "slug": "im-from",
+      "description": "I&#8217;m From je korejski kozmetički brend poznat po upotrebi prirodnih sastojaka i tradicionalnih korejskih metoda fermentacije kako bi se postigla efikasna i sigurna nega kože. Njihova filozofija se temelji na transparentnosti i jednostavnosti, koristeći samo najčišće sastojke iz prirode. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući tonere, serume, maske i kreme, sa naglaskom na ključne sastojke poput pirinča, meda, mugvorta i ginsenga. Ovi proizvodi su formulirani sa pažljivo odabranim prirodnim sastojcima, kao što su pirinčani toner, medena maska i ginseng serum. \r\n\r\nI&#8217;m From se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 10,
+      "image": {
+        "id": 1095,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/IM-FROM.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/IM-FROM-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/IM-FROM.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/IM-FROM-300x225.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/IM-FROM-768x576.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/IM-FROM-600x450.png 600w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "name": "I&#8217;M FROM",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/im-from/"
+    },
+    {
+      "id": 1247,
+      "name": "Illiyoon",
+      "slug": "illiyoon",
+      "description": "Illiyoon je korejski brend fokusiran na obnovu i jačanje zaštitne barijere kože uz minimalne, efikasne formule. Inspirisan dermatološkim pristupom, brend koristi blage, hipoalergene sastojke koji umiruju osetljivu i reaktivnu kožu. Posebnu pažnju posvećuje hidrataciji, lipidnoj ravnoteži i obnavljanju kože kroz napredne tehnologije kao što su ceramidi u kapsulama. Illiyoon je prepoznat po visokoj toleranciji i formulama koje pružaju dugotrajnu udobnost koži.",
+      "parent": 0,
+      "count": 7,
+      "image": {
+        "id": 24795,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/Illiyoon.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/Illiyoon-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/Illiyoon.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/11/Illiyoon-300x157.png 300w, https://kbeauty.rs/wp-content/uploads/2025/11/Illiyoon-1024x536.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/11/Illiyoon-768x402.png 768w, https://kbeauty.rs/wp-content/uploads/2025/11/Illiyoon-1000x523.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/11/Illiyoon-64x33.png 64w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "Illiyoon",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/illiyoon/"
+    },
+    {
+      "id": 400,
+      "name": "Innisfree",
+      "slug": "innisfree",
+      "description": "Innisfree je korejski kozmetički brend posvećen pružanju prirodne i efikasne nege kože. Njihova filozofija se temelji na korišćenju prirodnih sastojaka sa ostrva Jeju, poznatog po svojoj netaknutoj prirodi i bogatstvu minerala. Brend teži očuvanju ravnoteže prirode kroz ekološki prihvatljive prakse i održivo pakovanje. \r\n\r\nInnisfree nudi širok asortiman proizvoda, uključujući proizvode za čišćenje, hidrataciju, zaštitu od sunca i anti-age negu. Njihovi proizvodi su formulirani sa pažljivo odabranim prirodnim sastojcima, kao što su zeleni čaj, crni jeju čaj, med, aloe vera i mnogi drugi, koji pomažu u rešavanju različitih problema kože. \r\n\r\nBrend je posvećen održivosti i ekološkoj odgovornosti, koristeći ekološki prihvatljivo pakovanje i promovišući zelenu lepotu. Innisfree je takođe poznat po tome što je cruelty-free, što znači da ne testira svoje proizvode na životinjama.",
+      "parent": 0,
+      "count": 11,
+      "image": {
+        "id": 1096,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Innisfree.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Innisfree-300x121.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Innisfree.png 417w, https://kbeauty.rs/wp-content/uploads/2025/01/Innisfree-300x87.png 300w",
+        "sizes": "(max-width: 417px) 100vw, 417px",
+        "name": "Innisfree",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/innisfree/"
+    },
+    {
+      "id": 967,
+      "name": "Isntree",
+      "slug": "isntree",
+      "description": "Isntree je korejski kozmetički brend koji se ističe svojom posvećenošću prirodnim sastojcima, transparentnosti i održivosti. Osnovan 2010. godine, naziv brenda potiče od reči &#8220;island&#8221; (ostrvo), &#8220;natural&#8221; (prirodno) i &#8220;tree&#8221; (drvo), što simbolizuje čistu, netaknutu prirodu i rast zajedno sa potrošačima.Isntree se fokusira na korišćenje prirodnih, biljnih sastojaka kako bi pružio bezbedne i efikasne proizvode za negu kože. Brend je poznat po svojoj transparentnosti u pogledu sastojaka i procesa proizvodnje, kao i po tome što su svi proizvodi veganski, cruelty-free i bez štetnih hemikalija.",
+      "parent": 0,
+      "count": 8,
+      "image": {
+        "id": 13679,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/05/Isntree.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/05/Isntree-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/05/Isntree.png 1500w, https://kbeauty.rs/wp-content/uploads/2025/05/Isntree-300x150.png 300w, https://kbeauty.rs/wp-content/uploads/2025/05/Isntree-1024x512.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/05/Isntree-768x384.png 768w, https://kbeauty.rs/wp-content/uploads/2025/05/Isntree-1000x500.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/05/Isntree-64x32.png 64w",
+        "sizes": "(max-width: 1500px) 100vw, 1500px",
+        "name": "Isntree",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/isntree/"
+    },
+    {
+      "id": 1279,
+      "name": "iUNIK",
+      "slug": "iunik",
+      "description": "iUNIK je korejski brend zasnovan na minimalističkoj filozofiji, fokusiran na čiste, prirodne i visokokoncentrovane sastojke koji pružaju efikasnu, ali nežnu negu kože. Brend se ističe jasnim i transparentnim formulacijama bez parabena, veštačkih mirisa, alkohola i agresivnih hemikalija, što ga čini pogodnim i za osetljivu kožu. iUNIK koristi biljne ekstrakte, antioksidanse i fermentisane sastojke kako bi ojačao barijeru kože, smirio iritacije i pružio dubinsku hidrataciju. Njihov pristup “less ingredients, more results” čini brend izrazito popularnim u clean beauty kategoriji i u modernim K-beauty rutinama.",
+      "parent": 0,
+      "count": 9,
+      "image": {
+        "id": 26734,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/46e8733e1cf94.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/46e8733e1cf94.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/46e8733e1cf94.png 291w, https://kbeauty.rs/wp-content/uploads/2025/11/46e8733e1cf94-64x19.png 64w",
+        "sizes": "(max-width: 291px) 100vw, 291px",
+        "name": "46e8733e1cf94",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/iunik/"
+    },
+    {
+      "id": 892,
+      "name": "JAVIN DE SEOUL",
+      "slug": "javin-de-seoul",
+      "description": "JAVIN DE SEOUL – Korejski brend šminke inspirisan lepotom Seoula\r\n\r\nJAVIN DE SEOUL je savremeni brend šminke koji slavi autentičnu lepotu, inspirisan živopisnim trenucima Seoula i jednostavnošću svakodnevnog života. Priča počinje sa WINK linijom, koja nudi preciznu performansu i elegantnu kontrolu, a nastavlja se kroz BLOOM liniju sa prirodnim, blistavim tonovima i HUGGING linijom koja pruža lagano, koži prijatno iskustvo.\r\n\r\nSvaka linija brenda JAVIN DE SEOUL donosi jedinstvenu formulu koja ističe prirodnu lepotu, bilo da tražite savršen ruž za usne, sofisticirane senke za oči ili besprekornu bazu. Neka vaša svakodnevna rutina šminkanja postane uživanje uz proizvode koji spajaju kvalitet, eleganciju i inovaciju.",
+      "parent": 0,
+      "count": 13,
+      "image": {
+        "id": 10640,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/03/logo.svg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/03/logo.svg",
+        "srcset": "",
+        "sizes": "(max-width: 262px) 100vw, 262px",
+        "name": "logo",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/javin-de-seoul/"
+    },
+    {
+      "id": 877,
+      "name": "JM Solution",
+      "slug": "jm-solution",
+      "description": "JM Solution je korejski brend poznat po svojim inovativnim proizvodima za negu kože, sa posebnim naglaskom na hidrataciju i revitalizaciju. Brend se ističe korišćenjem visokokvalitetnih sastojaka kao što su med, morski kolagen i druge prirodne supstance, koje pomažu u obnovi kože i zaštiti od negativnih uticaja spoljnog okruženja. JM Solution nudi širok asortiman proizvoda, uključujući maske, serume i kreme, koji pružaju trenutne rezultate i dugoročne benefite za sve tipove kože.",
+      "parent": 0,
+      "count": 12,
+      "image": {
+        "id": 10109,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-1024x1024.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/03/JM-solution-64x64.png 64w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "JM-solution",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/jm-solution/"
+    },
+    {
+      "id": 401,
+      "name": "Judydoll",
+      "slug": "judydoll",
+      "description": "Judydoll je kineski brend šminke poznat po pristupačnim i kvalitetnim proizvodima koji omogućavaju korisnicima da izraze svoju kreativnost i individualnost. Brend se ističe svojim inovativnim i zabavnim pristupom šminki, nudeći proizvode koji kombinuju živopisne boje, moderne formule i pristupačne cene.\r\n\r\nJudydoll se fokusira na stvaranje proizvoda koji su jednostavni za upotrebu i pružaju dugotrajan efekat, što ih čini savršenim za svakodnevnu upotrebu. Brend je stekao popularnost među ljubiteljima šminke zahvaljujući svom modernom dizajnu i kvalitetu koji je dostupan širokom spektru korisnika.",
+      "parent": 0,
+      "count": 9,
+      "image": {
+        "id": 1097,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll.png 1080w, https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll-1024x1024.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/Judydoll-100x100.png 100w",
+        "sizes": "(max-width: 1080px) 100vw, 1080px",
+        "name": "Judydoll",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/judydoll/"
+    },
+    {
+      "id": 402,
+      "name": "Jumiso",
+      "slug": "jumiso",
+      "description": "Jumiso je korejski brend posvećen pružanju kvalitetne nege kože kroz proizvode sa efektivnim sastojcima i šarenim pakovanjima. Naziv brenda potiče od korejskih reči &#8220;ju&#8221; (주) što znači &#8220;dati&#8221; i &#8220;miso&#8221; (미소) što znači &#8220;osmeh&#8221;, odražavajući misiju brenda da svojim proizvodima donese osmeh korisnicima. \r\n\r\nJumiso koristi dobro poznate sastojke kao što su cica, vitamin C, aloe vera, puževa sluz i ceramidi, koji pomažu u rešavanju problema poput umora kože, hiperpigmentacije, znakova starenja, nedostatka elastičnosti i neravne teksture. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući maske za posvetljivanje, sredstva za čišćenje lica, serume, tonere i druge proizvode za negu kože. Njihovi proizvodi su poznati po efektivnim formulacijama i atraktivnim pakovanjima.",
+      "parent": 0,
+      "count": 10,
+      "image": {
+        "id": 1098,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Jumiso.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Jumiso.png",
+        "srcset": "",
+        "sizes": "(max-width: 284px) 100vw, 284px",
+        "name": "Jumiso",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/jumiso/"
+    },
+    {
+      "id": 403,
+      "name": "Kaja",
+      "slug": "kaja",
+      "description": "KAJA je korejski brend šminke koji se ističe inovativnim pristupom i visokokvalitetnim proizvodima. Brend je posvećen stvaranju šminke koja je istovremeno zabavna, efikasna i pogodna za svakodnevnu upotrebu. KAJA se fokusira na proizvode sa višestrukim funkcijama, omogućavajući korisnicima da postignu željeni izgled uz minimalan napor.\r\n\r\nBrend je poznat po svom modernom dizajnu i pažnji prema detaljima, što se odražava u njihovoj ponudi proizvoda. KAJA je stekla popularnost među ljubiteljima šminke zahvaljujući svojoj posvećenosti kvalitetu i inovacijama.",
+      "parent": 0,
+      "count": 51,
+      "image": {
+        "id": 1099,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Kaja.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Kaja-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Kaja.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Kaja-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Kaja-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Kaja-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Kaja-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Kaja-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/Kaja-100x100.png 100w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "name": "Kaja",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/kaja/"
+    },
+    {
+      "id": 1144,
+      "name": "KBeauty izbor",
+      "slug": "kbeauty-izbor",
+      "description": "",
+      "parent": 0,
+      "count": 5,
+      "image": null,
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/kbeauty-izbor/"
+    },
+    {
+      "id": 1249,
+      "name": "Kérastase",
+      "slug": "kerastase",
+      "description": "Kérastase je luksuzni francuski brend koji se ističe visokokvalitetnom negom kose i specijalizovanim formulama razvijenim u saradnji sa vrhunskim frizerima. Brend kombinuje naprednu nauku o kosi sa efikasnim aktivnim sastojcima kako bi pružio ciljanu negu za različite tipove i potrebe kose. Kérastase je prepoznat po personalizovanom pristupu i ritualima koji obnavljaju, jačaju i transformišu kosu već nakon prvih upotreba. Fokus je na snazi, sjaju, mekoći i zaštiti kose na profesionalnom nivou.",
+      "parent": 0,
+      "count": 6,
+      "image": {
+        "id": 24800,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/Kerastase.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/Kerastase-300x145.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/Kerastase.png 511w, https://kbeauty.rs/wp-content/uploads/2025/11/Kerastase-300x85.png 300w, https://kbeauty.rs/wp-content/uploads/2025/11/Kerastase-64x18.png 64w",
+        "sizes": "(max-width: 511px) 100vw, 511px",
+        "name": "Kérastase",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/kerastase/"
+    },
+    {
+      "id": 890,
+      "name": "KSECRET",
+      "slug": "ksecret",
+      "description": "KSECRET se ističe korišćenjem inovativnih formulacija koje kombinuju moderne tehnologije sa prirodnim ekstraktima, čime se omogućava postizanje optimalnih rezultata u tretmanima za negu kože. Brend je poznat po tome što nudi proizvode koji pomažu u hidrataciji, revitalizaciji i zaštiti kože, često koristeći sastojke poput bilja, biljnih ulja i drugih hranljivih stvari.",
+      "parent": 0,
+      "count": 10,
+      "image": {
+        "id": 10162,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/03/KSECRET_LOGO1_210x@2x.avif",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/03/KSECRET_LOGO1_210x@2x-300x90.avif",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/03/KSECRET_LOGO1_210x@2x.avif 420w, https://kbeauty.rs/wp-content/uploads/2025/03/KSECRET_LOGO1_210x@2x-300x64.avif 300w, https://kbeauty.rs/wp-content/uploads/2025/03/KSECRET_LOGO1_210x@2x-64x14.avif 64w",
+        "sizes": "(max-width: 420px) 100vw, 420px",
+        "name": "KSECRET_LOGO1_210x@2x",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/ksecret/"
+    },
+    {
+      "id": 1172,
+      "name": "KUNDAL",
+      "slug": "kundal",
+      "description": "KUNDAL je korejski brend specijalizovan za negu kose i tela, poznat po svojoj posvećenosti prirodnim sastojcima poput ulja makadamije, meda i biljnih ekstrakata, kao i po pažljivo razvijenim formulacijama bez parabela i silikona. Brend se ističe filozofijom „Nature Inspired Beauty“ i „Affordable Luxury“, kombinujući visok kvalitet sa pristupačnom cenom. KUNDAL posebno naglašava senzorski doživljaj kroz bogate mirise i estetski dizajn pakovanja, čime se svakodnevna nega pretvara u ritual. Brend je pogodan za korisnike koji traže holistički pristup nezi — od vlasišta do tela — i vrednuju formulu koja neguje, štiti i obnavlja bez kompromisa.",
+      "parent": 0,
+      "count": 11,
+      "image": {
+        "id": 22702,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/kundal.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/kundal-300x219.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/kundal.png 1225w, https://kbeauty.rs/wp-content/uploads/2025/11/kundal-300x54.png 300w, https://kbeauty.rs/wp-content/uploads/2025/11/kundal-1024x183.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/11/kundal-768x137.png 768w, https://kbeauty.rs/wp-content/uploads/2025/11/kundal-1000x179.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/11/kundal-64x11.png 64w",
+        "sizes": "(max-width: 1225px) 100vw, 1225px",
+        "name": "kundal",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/kundal/"
+    },
+    {
+      "id": 975,
+      "name": "Lador",
+      "slug": "lador",
+      "description": "Lador je korejski brend profesionalne nege kose, osnovan 2007. godine, koji kombinuje prirodne sastojke sa naučno razvijenim formulama kako bi pružio efikasnu negu kose kod kuće. Naziv brenda potiče od reči &#8220;Leaf&#8221; (list), simbolizujući prirodu, i &#8220;Adorable&#8221; (neodoljiv), odražavajući posvećenost brenda prirodnim sastojcima i prijatnom korisničkom iskustvu. Lador se fokusira na rešavanje različitih problema kose i vlasišta, uključujući oštećenje, suvoću, gubitak kose, perut i osetljivo vlasište. Njihovi proizvodi sadrže visokokvalitetne sastojke poput keratina, kolagena, svilenih peptida, biljnih ekstrakata i prirodnih ulja, koji zajedno obnavljaju strukturu kose, poboljšavaju elastičnost i vraćaju prirodan sjaj.",
+      "parent": 0,
+      "count": 19,
+      "image": {
+        "id": 13681,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/05/lador-LOGO.jpg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/05/lador-LOGO-300x300.jpg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/05/lador-LOGO.jpg 641w, https://kbeauty.rs/wp-content/uploads/2025/05/lador-LOGO-300x200.jpg 300w, https://kbeauty.rs/wp-content/uploads/2025/05/lador-LOGO-64x43.jpg 64w",
+        "sizes": "(max-width: 641px) 100vw, 641px",
+        "name": "lador-LOGO",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/lador/"
+    },
+    {
+      "id": 404,
+      "name": "Laneige",
+      "slug": "laneige",
+      "description": "Laneige je korejski kozmetički brend poznat po svojoj posvećenosti inovativnim formulacijama i visokokvalitetnim proizvodima za negu kože i šminku. Osnovan je 1994. godine kao deo Amorepacific grupe, sa misijom da pruži &#8220;dobro spavanje&#8221; koži kroz efikasne proizvode.\r\n\r\nLaneige nudi širok asortiman proizvoda, uključujući hidratantne kreme, serume, tonere i maske. Njihova poznata linija &#8220;Water Sleeping Mask&#8221; pruža intenzivnu hidrataciju tokom noći.\r\nBrend takođe nudi proizvode za šminkanje, kao što su ruževi, puderi i palete senki, koji kombinuju funkcionalnost sa zabavnim dizajnom.\r\n\r\nLaneige se ističe korišćenjem naprednih tehnologija i prirodnih sastojaka, kao što su kompleksi voća i biljaka, kako bi pružio efikasnu negu kože.",
+      "parent": 0,
+      "count": 18,
+      "image": {
+        "id": 1100,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE.png 2560w, https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE-1000x159.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE-300x48.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE-1024x162.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE-768x122.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE-1536x244.png 1536w, https://kbeauty.rs/wp-content/uploads/2025/01/LANEIGE-2048x325.png 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "name": "LANEIGE",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/laneige/"
+    },
+    {
+      "id": 1309,
+      "name": "ma:nyo",
+      "slug": "manyo",
+      "description": "Ma:nyo je korejski clean beauty brend koji se oslanja na prirodne, fermentisane i visokokoncentrovane sastojke kako bi podržao zdravlje i ravnotežu kože. Brend je poznat po transparentnim formulama bez agresivnih hemikalija, sa fokusom na jačanje kožne barijere, regeneraciju i dugoročnu negu kože. Ma:nyo kombinuje tradicionalne biljne ekstrakte sa savremenom dermatološkom naukom, stvarajući proizvode koji su pogodni i za osetljivu i problematičnu kožu. Zahvaljujući filozofiji koja stavlja akcenat na čistu formulaciju i dokazanu efikasnost, Ma:nyo je snažno pozicioniran u segmentu prirodne i funkcionalne korejske kozmetike.",
+      "parent": 0,
+      "count": 8,
+      "image": {
+        "id": 28446,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/manyo.jpg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/manyo-300x162.jpg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/manyo.jpg 311w, https://kbeauty.rs/wp-content/uploads/2025/12/manyo-300x156.jpg 300w, https://kbeauty.rs/wp-content/uploads/2025/12/manyo-64x33.jpg 64w",
+        "sizes": "(max-width: 311px) 100vw, 311px",
+        "name": "manyo",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/manyo/"
+    },
+    {
+      "id": 1251,
+      "name": "Marshique",
+      "slug": "marshique",
+      "description": "Marshique je korejski brend koji spaja naprednu tehnologiju i luksuzne teksture kako bi koži pružio vidljivu glatkoću, blistavost i poboljšanu elastičnost. Fokusira se na formule visokog učinka koje obnavljaju kožu i jačaju njenu otpornost na spoljne uticaje. Brend koristi pažljivo odabrane aktivne sastojke kako bi pružio luksuzan, ali efikasan pristup svakodnevnoj nezi kože. Marshique je prepoznat po sofisticiranim formulama i rezultatima koji ujednačavaju ton kože i poboljšavaju njen ukupni kvalitet.",
+      "parent": 0,
+      "count": 7,
+      "image": {
+        "id": 24797,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/sg-11134216-7qvfh-lki1tz7vvqee2c_tn.jpg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/sg-11134216-7qvfh-lki1tz7vvqee2c_tn-300x300.jpg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/sg-11134216-7qvfh-lki1tz7vvqee2c_tn.jpg 320w, https://kbeauty.rs/wp-content/uploads/2025/11/sg-11134216-7qvfh-lki1tz7vvqee2c_tn-300x300.jpg 300w, https://kbeauty.rs/wp-content/uploads/2025/11/sg-11134216-7qvfh-lki1tz7vvqee2c_tn-150x150.jpg 150w, https://kbeauty.rs/wp-content/uploads/2025/11/sg-11134216-7qvfh-lki1tz7vvqee2c_tn-50x50.jpg 50w, https://kbeauty.rs/wp-content/uploads/2025/11/sg-11134216-7qvfh-lki1tz7vvqee2c_tn-100x100.jpg 100w, https://kbeauty.rs/wp-content/uploads/2025/11/sg-11134216-7qvfh-lki1tz7vvqee2c_tn-64x64.jpg 64w",
+        "sizes": "(max-width: 320px) 100vw, 320px",
+        "name": "sg-11134216-7qvfh-lki1tz7vvqee2c_tn",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/marshique/"
+    },
+    {
+      "id": 405,
+      "name": "Mary&amp;May",
+      "slug": "marymay",
+      "description": "Mary&amp;May je korejski brend posvećen čistoj i efikasnoj nezi kože, koji koristi samo sigurne i transparentno deklarisane sastojke. Njihova misija je pružiti korisnicima proizvode bogate aktivnim sastojcima koji su dobri za kožu, koristeći visokokvalitetne sigurne sastojke i transparentnost u deklaraciji sastojaka kako bi olakšali odluke pri kupovini. \r\n\r\nBrend se zalaže za ekološki prihvatljivo pakovanje i nikada ne testira svoje proizvode na životinjama, što odražava njihovu posvećenost održivosti i etici. \r\n\r\nMary&amp;May nudi širok asortiman proizvoda, uključujući serume, kreme, tonike i maske, koji su formulirani sa pažljivo odabranim sastojcima kao što su niacinamid, peptidi, hijaluronska kiselina i ekstrakti biljaka poput Cica i Houttuynia Cordata. Ovi proizvodi su dizajnirani da zadovolje različite potrebe kože, kao što su hidratacija, umirenje i anti-age efekti. \r\n\r\nMary&amp;May se ističe posvećenostšću čistoj lepoti, koristeći samo sigurne i čiste sastojke, sa transparentnošću u deklaraciji sastojaka i ekološki prihvatljivim pakovanjima, što ih čini pouzdanim izborom za one koji traže efikasnu i odgovornu negu kože.",
+      "parent": 0,
+      "count": 55,
+      "image": {
+        "id": 1101,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/MaryMay.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/MaryMay-300x208.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/MaryMay.png 783w, https://kbeauty.rs/wp-content/uploads/2025/01/MaryMay-300x80.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/MaryMay-768x204.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/MaryMay-600x159.png 600w",
+        "sizes": "(max-width: 783px) 100vw, 783px",
+        "name": "Mary&#038;May",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/marymay/"
+    },
+    {
+      "id": 406,
+      "name": "Medicube",
+      "slug": "medicube",
+      "description": "Medicube je korejski kozmetički brend poznat po inovativnim proizvodima koji kombinuju dermatološke tehnologije sa svakodnevnom negom kože. Njihova misija je pružiti efikasna rešenja za različite probleme kože, koristeći pažljivo istražene i testirane sastojke.\r\n\r\nBrend nudi širok asortiman proizvoda, uključujući čistače, serume, kreme i uređaje za negu kože. Medicube je posebno poznat po svojim uređajima za kućnu upotrebu, kao što je Booster Pro, koji koristi naprednu tehnologiju za poboljšanje apsorpcije proizvoda i poboljšanje teksture kože.\r\n\r\nMedicube se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 57,
+      "image": {
+        "id": 1102,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Medicube.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Medicube-300x251.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Medicube.png 1290w, https://kbeauty.rs/wp-content/uploads/2025/01/Medicube-1000x195.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Medicube-300x58.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Medicube-1024x199.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Medicube-768x149.png 768w",
+        "sizes": "(max-width: 1290px) 100vw, 1290px",
+        "name": "Medicube",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/medicube/"
+    },
+    {
+      "id": 1291,
+      "name": "MEDITHERAPY",
+      "slug": "meditherapy",
+      "description": "Meditherapy je korejski brend koji kombinuje naučno razvijene formule i napredne dermatološke pristupe kako bi pružio ciljanu negu kože. Fokusiran je na regeneraciju, jačanje barijere i umirivanje iritacija kroz visoko funkcionalne, nežne i stabilne sastojke. Brend je prepoznatljiv po minimalističkim formulacijama koje donose maksimalnu efikasnost, posebno kod suve, osetljive i narušene kože. Meditherapy povezuje profesionalnu negu i svakodnevnu upotrebljivost, pružajući vidljive i dugotrajne rezultate.",
+      "parent": 0,
+      "count": 3,
+      "image": {
+        "id": 28108,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/Meditherapy.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/Meditherapy.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/Meditherapy.png 180w, https://kbeauty.rs/wp-content/uploads/2025/12/Meditherapy-64x6.png 64w",
+        "sizes": "(max-width: 180px) 100vw, 180px",
+        "name": "Meditherapy",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/meditherapy/"
+    },
+    {
+      "id": 905,
+      "name": "Melixir",
+      "slug": "melixir",
+      "description": "Melixir je prvi korejski veganski brend za negu kože, posvećen razvoju biljnih proizvoda namenjenih osetljivoj koži. Inspirisan azijskim lekovitim biljkama, Melixir kombinuje tradicionalne sastojke sa savremenom naukom kako bi stvorio efikasne formulacije koje su nežne prema koži. Njihova misija je da učine zdravu i održivu negu kože dostupnom svima, uz obećanje da će svi proizvodi biti 100% veganski, dizajnirani za osetljivu kožu i proizvedeni na održiv način. Melixir takođe koristi biorazgradive materijale i resurse iz post-potrošačkog otpada kako bi smanjio svoj ekološki otisak. Njihova filozofija se zasniva na uverenju da je priroda najčistiji oblik lepote, pružajući korisnicima proizvode koji neguju kožu na zdrav i održiv način.",
+      "parent": 0,
+      "count": 1,
+      "image": {
+        "id": 11535,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/600x200_200x.avif",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/600x200_200x.avif",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/600x200_200x.avif 200w, https://kbeauty.rs/wp-content/uploads/2025/04/600x200_200x-64x21.avif 64w",
+        "sizes": "(max-width: 200px) 100vw, 200px",
+        "name": "600x200_200x",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/melixir/"
+    },
+    {
+      "id": 908,
+      "name": "MIGUHARA",
+      "slug": "miguhara",
+      "description": "MIGUHARA je korejski brend za negu kože osnovan 2013. godine, koji spaja snagu prirode sa naprednom naukom. Njihova filozofija se temelji na korišćenju biljnih ekstrakata umesto pročišćenih voda u formulacijama, čime se postiže veća koncentracija prirodnih sastojaka koji neguju i obnavljaju kožu. Proizvodi su hipoalergeni i fokusirani na regeneraciju kože, pružajući bezbedna i efikasna rešenja za različite tipove kože. MIGUHARA je posvećen održivim praksama, koristeći ekološki prihvatljive materijale u razvoju i pakovanju proizvoda.",
+      "parent": 0,
+      "count": 3,
+      "image": {
+        "id": 11538,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb.webp",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb-300x300.webp",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb.webp 800w, https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb-300x300.webp 300w, https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb-150x150.webp 150w, https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb-768x768.webp 768w, https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb-50x50.webp 50w, https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb-100x100.webp 100w, https://kbeauty.rs/wp-content/uploads/2025/04/miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb-64x64.webp 64w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "name": "miguhara-lmching-group-limited_8b8bb7b6-84e9-4ef0-9071-2b0e27fe8ebb",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/miguhara/"
+    },
+    {
+      "id": 915,
+      "name": "miseenscéne",
+      "slug": "miseenscene",
+      "description": "Mise en scène je korejski brend specijalizovan za proizvode za negu i stilizovanje kose. Naziv brenda potiče od francuskog izraza koji znači &#8220;postaviti na scenu&#8221;, što odražava filozofiju brenda da pruža proizvode koji omogućavaju korisnicima da kreiraju savršen izgled kose, kao da režiraju scenu u filmu. Asortiman proizvoda obuhvata različite šampone, regeneratore, serume i proizvode za stilizovanje, dizajnirane da zadovolje različite potrebe i tipove kose. Jedan od najpoznatijih proizvoda je Perfect Serum, koji kombinuje različite vrste ulja za intenzivnu hidrataciju i sjaj kose. Mise en scène veruje da promena frizure može drastično unaprediti izgled i samopouzdanje, pružajući proizvode koji omogućavaju korisnicima da izraze svoju jedinstvenu lepotu kroz stilizovanje kose.",
+      "parent": 0,
+      "count": 3,
+      "image": {
+        "id": 11585,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene.jpg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-300x300.jpg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene.jpg 1659w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-300x298.jpg 300w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-1024x1018.jpg 1024w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-150x150.jpg 150w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-768x763.jpg 768w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-1536x1527.jpg 1536w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-1000x994.jpg 1000w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-50x50.jpg 50w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-100x100.jpg 100w, https://kbeauty.rs/wp-content/uploads/2025/04/miseenscene-64x64.jpg 64w",
+        "sizes": "(max-width: 1659px) 100vw, 1659px",
+        "name": "miseenscéne",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/miseenscene/"
+    },
+    {
+      "id": 407,
+      "name": "Missha",
+      "slug": "missha",
+      "description": "Missha je korejski kozmetički brend poznat po visokokvalitetnim proizvodima za negu kože i šminku, koji kombinuju efikasnost sa pristupačnim cenama. Osnovan je 2000. godine, a brend je deo Amorepacific grupe, jedne od najvećih korejskih kozmetičkih kompanija.\r\n\r\nMissha nudi širok asortiman proizvoda, uključujući BB kreme, serume, esencije i maske. Njihova popularna linija &#8220;Time Revolution&#8221; sadrži proizvode sa fermentisanim sastojcima koji pomažu u obnovi kože i borbi protiv starenja.\r\n\r\nBrend je poznat po svojim BB kremama, kao što je &#8220;M Perfect Cover BB Cream&#8221;, koja pruža srednje do visoko prekrivanje, dok istovremeno hidrira kožu i štiti je od UV zračenja.\r\n\r\nMissha se ističe posvećenostšću kvalitetu i inovacijama, nudeći proizvode koji zadovoljavaju različite potrebe potrošača.",
+      "parent": 0,
+      "count": 40,
+      "image": {
+        "id": 1103,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/MISSHA.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/MISSHA.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/MISSHA.png 225w, https://kbeauty.rs/wp-content/uploads/2025/01/MISSHA-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/01/MISSHA-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/MISSHA-50x50.png 50w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "MISSHA",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/missha/"
+    },
+    {
+      "id": 408,
+      "name": "Mixsoon",
+      "slug": "mixsoon",
+      "description": "Mixsoon je korejski kozmetički brend koji se fokusira na minimalistički pristup nezi kože, koristeći čiste, organski uzgojene esencije prilagođene dnevnim potrebama kože. Njihova filozofija se temelji na korišćenju samo esencijalnih sastojaka, bez nepotrebnih aditiva, kako bi se postigla zdrava i blistava koža. \r\n\r\nBrend promoviše trostruki složeni režim nege kože, koristeći fermentisane esencije kao što su esencija od pasulja, galakto-mices fermentisana esencija i bifida fermentisana esencija. Ove esencije prolaze kroz proces fermentacije od 72 sata, što omogućava razgradnju molekula na sitnije čestice, olakšavajući njihovu apsorpciju u kožu i pružajući vidljive rezultate. \r\n\r\nMixsoon se zalaže za &#8220;čistu lepotu&#8221;, koristeći samo sigurne i esencijalne sastojke, bez onih koji mogu oštetiti kožu. Brend je takođe posvećen održivosti, koristeći ekološki prihvatljivo pakovanje koje se lako reciklira. Dodatno, Mixsoon sponzoriše &#8220;Dream Blossom Academy&#8221;, program umetnosti za autistične umetnike, i donira deo svojih prihoda za zaštitu polarnih medveda.",
+      "parent": 0,
+      "count": 19,
+      "image": {
+        "id": 1104,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/MIXSOON.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/MIXSOON-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/MIXSOON.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/01/MIXSOON-1000x523.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/MIXSOON-300x157.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/MIXSOON-1024x536.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/MIXSOON-768x402.png 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "MIXSOON",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/mixsoon/"
+    },
+    {
+      "id": 1296,
+      "name": "moev",
+      "slug": "moev",
+      "description": "moev je korejski brend specijalizovan za naprednu negu kose, fokusiran na formule koje obnavljaju, jačaju i štite vlas od korena do vrhova. Njihova filozofija zasniva se na kombinaciji efikasnih aktivnih sastojaka i nežnih tekstura koje vidljivo poboljšavaju hidrataciju, mekoću i elastičnost kose. Brend je poznat po tretmanima, šamponima i maskama koje ciljano deluju na oštećenu, suvu i hemijski tretiranu kosu. Moev donosi profesionalne rezultate u kućnu rutinu, pružajući negu koja vraća zdrav izgled i prirodni sjaj kose.",
+      "parent": 0,
+      "count": 4,
+      "image": {
+        "id": 28113,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/MOEV.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/MOEV-300x180.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/MOEV.png 360w, https://kbeauty.rs/wp-content/uploads/2025/12/MOEV-300x150.png 300w, https://kbeauty.rs/wp-content/uploads/2025/12/MOEV-64x32.png 64w",
+        "sizes": "(max-width: 360px) 100vw, 360px",
+        "name": "MOEV",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/moev/"
+    },
+    {
+      "id": 1333,
+      "name": "Mucent",
+      "slug": "mucent",
+      "description": "",
+      "parent": 0,
+      "count": 1,
+      "image": null,
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/mucent/"
+    },
+    {
+      "id": 1293,
+      "name": "MUZIGAE MANSION",
+      "slug": "muzigae-mansion",
+      "description": "Muzigae Mansion je korejski brend koji spaja umetnost, dizajn i makeup u jedinstvenu estetsku priču. Poznat je po skulpturalnim, vizuelno upečatljivim pakovanjima i formulama koje naglašavaju teksturu, pigment i sofisticiran finiš. Njihova filozofija ističe individualnost i izražavanje kroz luksuzne, moderne i pažljivo razvijene proizvode. Muzigae Mansion donosi avangardni pristup šminki, kombinujući visoke performanse sa autentičnim, artističkim identitetom.",
+      "parent": 0,
+      "count": 27,
+      "image": {
+        "id": 28110,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/MUZIGAE-MANSION.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/MUZIGAE-MANSION.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/MUZIGAE-MANSION.png 100w, https://kbeauty.rs/wp-content/uploads/2025/12/MUZIGAE-MANSION-64x29.png 64w",
+        "sizes": "(max-width: 100px) 100vw, 100px",
+        "name": "MUZIGAE MANSION",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/muzigae-mansion/"
+    },
+    {
+      "id": 731,
+      "name": "Nacific",
+      "slug": "nacific",
+      "description": "Nacific (Natural Pacific) je popularni korejski brend koji se specijalizuje za pružanje prirodne i efikasne nege kože. Sa jasnim fokusom na upotrebu prirodnih sastojaka, Nacific je posvećen stvaranju proizvoda koji pružaju dugoročne rezultate i odgovaraju svim tipovima kože. Njihova filozofija je jednostavna – koristiti najčistije prirodne ekstrakte i najsavremeniju tehnologiju kako bi stvorili proizvode koji su nežni, ali efikasni.\r\n\r\nNacific proizvodi su formulisani sa pažnjom prema potrebama osetljive kože, a brend je poznat po tome što se oslanja na biljne ekstrakte poput lavande, ruže, zelenog čaja i aloe vera, koji imaju umirujuća, hidratantna i regenerativna svojstva. Brend nudi širok spektar proizvoda uključujući tonere, serume, esencije i maske koji su prilagođeni za postizanje zdrave, blistave i hidrirane kože.",
+      "parent": 0,
+      "count": 4,
+      "image": {
+        "id": 6678,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/02/Nacific.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/02/Nacific-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/02/Nacific.png 750w, https://kbeauty.rs/wp-content/uploads/2025/02/Nacific-300x169.png 300w",
+        "sizes": "(max-width: 750px) 100vw, 750px",
+        "name": "Nacific",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/nacific/"
+    },
+    {
+      "id": 1297,
+      "name": "Nature Republic",
+      "slug": "nature-republic",
+      "description": "Nature Republic je korejski brend inspirisan prirodnim sastojcima iz celog sveta, fokusiran na negu kože koja kombinuje blage formule i visok stepen efikasnosti. Njihova filozofija zasniva se na upotrebi biljnih ekstrakata, minerala i čistih kompleksa koji obnavljaju, hidriraju i štite kožu. Brend je prepoznatljiv po pristupačnom, ali kvalitetnom pristupu nezi, sa teksturama koje odgovaraju različitim tipovima kože, uključujući osetljivu. Nature Republic spaja snagu prirode i savremenu korejsku tehnologiju kako bi pružio vidljive i pouzdane rezultate.",
+      "parent": 0,
+      "count": 8,
+      "image": {
+        "id": 28114,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/Nature-Republic.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/Nature-Republic.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/Nature-Republic.png 225w, https://kbeauty.rs/wp-content/uploads/2025/12/Nature-Republic-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/12/Nature-Republic-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/12/Nature-Republic-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/12/Nature-Republic-64x64.png 64w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "Nature Republic",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/nature-republic/"
+    },
+    {
+      "id": 982,
+      "name": "NEEDLY",
+      "slug": "needly",
+      "description": "NEEDLY je korejski brend kozmetike koji se ističe minimalističkim pristupom nezi kože, fokusirajući se na esencijalne i efikasne formule koje poštuju prirodnu ravnotežu kože. Naziv brenda potiče od izraza &#8220;Need to love yourself&#8221;, naglašavajući važnost samoljublja kroz jednostavne i pouzdane proizvode. Filozofija brenda zasniva se na ideji da koži treba pružiti samo ono što joj je zaista potrebno, bez suvišnih sastojaka ili agresivnih hemikalija. NEEDLY koristi čiste, bezbedne i veganske sastojke, izbegavajući alkohol, veštačke mirise i boje, što njihove proizvode čini pogodnim i za osetljivu kožu.",
+      "parent": 0,
+      "count": 7,
+      "image": {
+        "id": 14157,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/05/NEEDLY.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/05/NEEDLY.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/05/NEEDLY.png 180w, https://kbeauty.rs/wp-content/uploads/2025/05/NEEDLY-64x6.png 64w",
+        "sizes": "(max-width: 180px) 100vw, 180px",
+        "name": "NEEDLY",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/needly/"
+    },
+    {
+      "id": 983,
+      "name": "NEOGEN DERMALOGY",
+      "slug": "neogen-dermalogy",
+      "description": "NEOGEN DERMALOGY je korejski kozmetički brend koji kombinuje naprednu biotehnologiju sa prirodnim sastojcima kako bi pružio efikasna rešenja za različite potrebe kože. Osnovan pod okriljem kompanije Outin Futures, NEOGEN DERMALOGY se ističe inovativnim pristupom nezi kože, fokusirajući se na visokoperformansne formule koje su rezultat opsežnih istraživanja i kliničkih testiranja.NEOGEN DERMALOGY teži razvoju proizvoda koji pružaju &#8220;prave koristi&#8221; za kožu, koristeći selektivno odabrane sastojke i napredne tehnologije.",
+      "parent": 0,
+      "count": 1,
+      "image": {
+        "id": 14159,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/05/NEOGEN-DERMALOGY-1.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/05/NEOGEN-DERMALOGY-1.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/05/NEOGEN-DERMALOGY-1.png 180w, https://kbeauty.rs/wp-content/uploads/2025/05/NEOGEN-DERMALOGY-1-64x9.png 64w",
+        "sizes": "(max-width: 180px) 100vw, 180px",
+        "name": "NEOGEN DERMALOGY",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/neogen-dermalogy/"
+    },
+    {
+      "id": 914,
+      "name": "NOVO",
+      "slug": "novo",
+      "description": "​NOVO je kozmetički brend koji se ističe u svetu lepote kroz svoju posvećenost visokokvalitetnim proizvodima, uključujući tečne mat ruževe, palete senki i tečne olovke za oči. Proizvodi su poznati po svojoj dugotrajnoj formuli koja ne ostavlja tragove i otporna je na vodu.",
+      "parent": 0,
+      "count": 1,
+      "image": {
+        "id": 11584,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/novo.jpeg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/novo.jpeg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/novo.jpeg 225w, https://kbeauty.rs/wp-content/uploads/2025/04/novo-150x150.jpeg 150w, https://kbeauty.rs/wp-content/uploads/2025/04/novo-50x50.jpeg 50w, https://kbeauty.rs/wp-content/uploads/2025/04/novo-100x100.jpeg 100w, https://kbeauty.rs/wp-content/uploads/2025/04/novo-64x64.jpeg 64w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "novo",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/novo/"
+    },
+    {
+      "id": 409,
+      "name": "Numbuzin",
+      "slug": "numbuzin",
+      "description": "Numbuzin je korejski kozmetički brend poznat po svom inovativnom pristupu nezi kože, koji pojednostavljuje izbor proizvoda korišćenjem brojeva umesto složenih naziva. Njihova filozofija &#8220;Šta je tvoj broj?&#8221; omogućava korisnicima da lako pronađu proizvode koji odgovaraju njihovim specifičnim potrebama. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući čistače, tonike, serume, kreme i maske, koji su formulisani sa pažljivo odabranim sastojcima kao što su galakto-mices i bifida fermentisani ekstrakti, vitamin C, hijaluronska kiselina i niacinamid. Ovi proizvodi su dizajnirani da zadovolje različite potrebe kože, kao što su hidratacija, umirenje, anti-age efekti i borba protiv hiperpigmentacije. \r\n\r\nNumbuzin se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 20,
+      "image": {
+        "id": 1105,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Numbuzin.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Numbuzin-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Numbuzin.png 900w, https://kbeauty.rs/wp-content/uploads/2025/01/Numbuzin-300x100.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Numbuzin-768x256.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/Numbuzin-600x200.png 600w",
+        "sizes": "(max-width: 900px) 100vw, 900px",
+        "name": "Numbuzin",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/numbuzin/"
+    },
+    {
+      "id": 1298,
+      "name": "nutseline",
+      "slug": "nutseline",
+      "description": "Nutseline je korejski brend fokusiran na negu kože koja kombinuje hranljive biljne ekstrakte i nežne, čiste formulacije. Njihov pristup zasniva se na bogatim teksturama i sastojcima koji obnavljaju hidrataciju, poboljšavaju mekoću i jačaju prirodnu barijeru kože. Brend je prepoznatljiv po umirujućim formulama koje odgovaraju i osetljivoj koži, pružajući balans između prirodnih ulja i laganog osećaja na koži. Nutseline donosi jednostavnu, prijatnu i efikasnu rutinu nege sa fokusom na zdrav i nežan glow.",
+      "parent": 0,
+      "count": 6,
+      "image": {
+        "id": 28115,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/NUTSELINE.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/NUTSELINE.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/NUTSELINE.png 225w, https://kbeauty.rs/wp-content/uploads/2025/12/NUTSELINE-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/12/NUTSELINE-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/12/NUTSELINE-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/12/NUTSELINE-64x64.png 64w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "NUTSELINE",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/nutseline/"
+    },
+    {
+      "id": 1068,
+      "name": "Ongredients",
+      "slug": "ongredients",
+      "description": "Ongredients je minimalistički korejski brend čijom se filozofijom dominira koncept „less is more“ – koristi isključivo neke od najmoćnijih prirodnih sastojaka, kao što su centella asiatica i butterfly pea flower, za nežnu, ali efikasnu negu kože. Brend je 100 % veganski, cruelty‑free i dermatološki testiran, sa ekološki prihvatljivim ambalažama, što ga čini idealnim za ljubitelje čiste lepote. Uz to, Ongredients proizvodi, poput Skin Barrier Calming Lotion s 9‑peptidnim kompleksom, ciljaju jačanje kožne barijere i hidrataciju bez iritacije.",
+      "parent": 0,
+      "count": 3,
+      "image": {
+        "id": 15437,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/06/logo.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/06/logo.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/06/logo.png 220w, https://kbeauty.rs/wp-content/uploads/2025/06/logo-64x10.png 64w",
+        "sizes": "(max-width: 220px) 100vw, 220px",
+        "name": "logo",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/ongredients/"
+    },
+    {
+      "id": 906,
+      "name": "OOTD BEAUTY",
+      "slug": "ootd-beauty",
+      "description": "​OOTD Beauty je korejski veganski brend za negu kože koji kombinuje naučno utemeljene formule sa održivim sastojcima, pružajući rešenja za različite tipove i probleme kože. Njihova posvećenost čistoj i održivoj lepoti ogleda se u korišćenju funkcionalnih aktivnih sastojaka koji su klinički testirani i dokazano efikasni. Svi proizvodi su 100% proizvedeni u Koreji i pogodni za osetljivu kožu. OOTD Beauty teži inovacijama u nezi kože, pružajući korisnicima proizvode koji su istovremeno efikasni i ekološki prihvatljivi.",
+      "parent": 0,
+      "count": 11,
+      "image": {
+        "id": 11536,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d.webp",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d-300x300.webp",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d.webp 1000w, https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d-300x300.webp 300w, https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d-150x150.webp 150w, https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d-768x768.webp 768w, https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d-50x50.webp 50w, https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d-100x100.webp 100w, https://kbeauty.rs/wp-content/uploads/2025/04/a7aef420ab08eacd0433598b6e84b75d-64x64.webp 64w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "name": "a7aef420ab08eacd0433598b6e84b75d",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/ootd-beauty/"
+    },
+    {
+      "id": 1338,
+      "name": "Orien",
+      "slug": "orien",
+      "description": "",
+      "parent": 0,
+      "count": 3,
+      "image": null,
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/orien/"
+    },
+    {
+      "id": 1299,
+      "name": "Parnell",
+      "slug": "parnell",
+      "description": "Parnell je korejski skincare brend poznat po naučno razvijenim formulama koje kombinuju čiste sastojke i napredne tehnologije za obnovu i zaštitu kože. Njihov pristup naglašava jačanje barijere, dugotrajnu hidrataciju i umirivanje osetljive kože kroz pažljivo odabrane aktivne komplekse. Brend je prepoznatljiv po minimalističkim, efikasnim formulacijama koje pružaju vidljive rezultate bez iritacije. Parnell nudi uravnoteženu, modernu rutinu nege kože zasnovanu na dermatološkoj ekspertizi.",
+      "parent": 0,
+      "count": 1,
+      "image": {
+        "id": 28116,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/Parnell.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/Parnell.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/Parnell.png 120w, https://kbeauty.rs/wp-content/uploads/2025/12/Parnell-64x15.png 64w",
+        "sizes": "(max-width: 120px) 100vw, 120px",
+        "name": "Parnell",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/parnell/"
+    },
+    {
+      "id": 410,
+      "name": "Peripera",
+      "slug": "peripera",
+      "description": "Peripera je korejski brend šminke poznat po svojim inovativnim i zabavnim proizvodima. Osnovan 2006. godine kao podbrend Clio Cosmetics, Peripera se brzo etablirao kao brend koji nudi proizvode sa živopisnim bojama i modernim dizajnom, privlačeći mlade i dinamične korisnike. \r\n\r\nBrend je poznat po svom tintu za usne, kao što su Ink The Velvet i Ink Airy Velvet, koje pružaju dugotrajan efekat i bogate boje. Pored toga, Peripera nudi širok spektar proizvoda za oči, nokte i lice, omogućavajući korisnicima da kreiraju raznolike i kreativne look-ove.",
+      "parent": 0,
+      "count": 69,
+      "image": {
+        "id": 1106,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Peripera.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Peripera.png",
+        "srcset": "",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "name": "Peripera",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/peripera/"
+    },
+    {
+      "id": 411,
+      "name": "Petitfee",
+      "slug": "petitfee",
+      "description": "Petitfee je korejski kozmetički brend poznat po svojoj posvećenosti prirodnim sastojcima i inovativnim proizvodima za negu kože. Osnovan 2007. godine, brend se fokusira na stvaranje efikasnih kozmetičkih proizvoda koji neguju prirodnu snagu kože. \r\n\r\n\r\nPetitfee koristi prirodne sastojke kao što su zlatne čestice, puževa sluz, crni biser i drugi biljni ekstrakti, koji pomažu u hidrataciji, revitalizaciji i poboljšanju elastičnosti kože. \r\n\r\nBrend je posebno poznat po svojim hidrogelnim flasterima za oči, kao što su &#8220;Gold &amp; Snail Hydrogel Eye Patch&#8221; i &#8220;Black Pearl &amp; Gold Eye Patch&#8221;, koji pomažu u smanjenju podočnjaka i oteklina. \r\n\r\nPetitfee se ističe posvećenostšću kvalitetu i inovacijama, nudeći proizvode koji zadovoljavaju različite potrebe potrošača.",
+      "parent": 0,
+      "count": 16,
+      "image": {
+        "id": 1107,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/PETITFEE.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/PETITFEE-300x217.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/PETITFEE.png 656w, https://kbeauty.rs/wp-content/uploads/2025/01/PETITFEE-300x99.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/PETITFEE-600x198.png 600w",
+        "sizes": "(max-width: 656px) 100vw, 656px",
+        "name": "PETITFEE",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/petitfee/"
+    },
+    {
+      "id": 1287,
+      "name": "plu",
+      "slug": "plu",
+      "description": "Plu je korejski brend posvećen naprednoj nezi tela, kombinujući prirodne ekstrakte i savremene formule za vidljivo glađu, mekšu i zdraviju kožu. Fokusira se na nežne, ali efikasne eksfolijante i hidratantne teksture koje obnavljaju kožu bez iritacija. Brend je prepoznatljiv po čistim formulacijama, prijatnim mirisnim profilima i balansu prirodnih ulja i hranljivih sastojaka. Plu donosi spa iskustvo u kućnu rutinu, pružajući luksuzan osećaj svakodnevne nege.",
+      "parent": 0,
+      "count": 5,
+      "image": {
+        "id": 28104,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/logo2.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/logo2.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/logo2.png 66w, https://kbeauty.rs/wp-content/uploads/2025/12/logo2-64x39.png 64w",
+        "sizes": "(max-width: 66px) 100vw, 66px",
+        "name": "logo2",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/plu/"
+    },
+    {
+      "id": 1300,
+      "name": "PURCELL",
+      "slug": "purcell",
+      "description": "Purcell je korejski brend posvećen čistim, blagim i efikasnim formulama koje pružaju svakodnevnu negu kože bez iritacija. Njihov pristup zasniva se na minimalizmu i upotrebi sastojaka koji obnavljaju hidrataciju, umiruju i održavaju balans kože. Brend je poznat po formulacijama koje odgovaraju osetljivoj koži i fokusiraju se na jačanje barijere i prirodan, zdrav izgled kože. Purcell donosi jednostavnu, sigurnu i pouzdanu negu za one koji traže stabilne i nežne skincare proizvode.",
+      "parent": 0,
+      "count": 7,
+      "image": {
+        "id": 28117,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/PURCELL.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/PURCELL.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/PURCELL.png 225w, https://kbeauty.rs/wp-content/uploads/2025/12/PURCELL-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/12/PURCELL-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/12/PURCELL-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/12/PURCELL-64x64.png 64w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "PURCELL",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/purcell/"
+    },
+    {
+      "id": 412,
+      "name": "Purito Seoul",
+      "slug": "purito-seoul",
+      "description": "Purito Seoul je korejski kozmetički brend koji se fokusira na korišćenje prirodnih sastojaka i održive prakse kako bi pružio efikasnu i sigurnu negu kože. Njihova filozofija se temelji na jednostavnosti i transparentnosti, sa naglaskom na proizvode koji su pogodni za sve tipove kože, uključujući osetljivu. \r\n\r\nBrend je poznat po liniji proizvoda Wonder Releaf Centella, koja koristi centellu asiatiku kao ključni sastojak za brzo umirenje crvenila i iritacija kože. Ovi proizvodi su veganski, cruelty-free i formulirani sa pažljivo odabranim prirodnim sastojcima. \r\n\r\nPurito Seoul se zalaže za ekološki prihvatljivo pakovanje i transparentnost u deklaraciji sastojaka, što ih čini pouzdanim izborom za one koji traže odgovornu negu kože.",
+      "parent": 0,
+      "count": 27,
+      "image": {
+        "id": 1108,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/PURITOSEOUL.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/PURITOSEOUL-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/PURITOSEOUL.png 800w, https://kbeauty.rs/wp-content/uploads/2025/01/PURITOSEOUL-300x169.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/PURITOSEOUL-768x432.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/PURITOSEOUL-600x338.png 600w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "name": "PURITOSEOUL",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/purito-seoul/"
+    },
+    {
+      "id": 413,
+      "name": "Pyunkang Yul",
+      "slug": "pyunkang-yul",
+      "description": "Pyunkang Yul je korejski brend za negu kože koji je razvila poznata Pyunkang Oriental Medicine Clinic, specijalizovana za lečenje atopijskih poremećaja kože. Filozofija brenda temelji se na korišćenju minimalnog broja sastojaka, fokusirajući se na one koji su najneophodniji za zdravlje kože. \r\n\r\nFormulacije sadrže samo esencijalne sastojke, bez nepotrebnih hemikalija, kako bi se smanjila mogućnost iritacije, što ih čini pogodnim za osetljivu kožu. Koriste se tradicionalni biljni sastojci poznati po svojim umirujućim i hidratantnim svojstvima, što doprinosi ravnoteži i zdravlju kože. Proizvodi su formulisani bez dodatka veštačkih mirisa i boja, smanjujući rizik od alergijskih reakcija. \r\n\r\nPyunkang Yul je posvećen pružanju proizvoda koji pomažu koži da postigne i održi svoju prirodnu ravnotežu, koristeći pristup zasnovan na tradicionalnoj istočnoj medicini prilagođen modernim potrebama nege kože.",
+      "parent": 0,
+      "count": 10,
+      "image": {
+        "id": 1109,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Pyunkangyul.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Pyunkangyul-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Pyunkangyul.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/01/Pyunkangyul-1000x523.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/Pyunkangyul-300x157.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/Pyunkangyul-1024x536.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/Pyunkangyul-768x402.png 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "Pyunkangyul",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/pyunkang-yul/"
+    },
+    {
+      "id": 414,
+      "name": "Real Barrier",
+      "slug": "real-barrier",
+      "description": "Real Barrier je korejski brend za negu kože specijalizovan za jačanje i zaštitu prirodne barijere kože. Njihovi proizvodi su posebno formulisani za suvu i osetljivu kožu, koristeći patentiranu MLE® (Multi-Lamellar Emulsion) tehnologiju koja oponaša strukturu prirodnih lipida kože, pomažući u obnovi i održavanju njene zaštitne funkcije. \r\n\r\nMLE® tehnologija: Ova tehnologija koristi kompleks ceramida za hidrataciju kože i jačanje njene barijere, pružajući dugotrajnu vlagu do 48 sati. \r\n\r\nHipoalergene formulacije: Proizvodi su dermatološki testirani i pogodni za osetljivu kožu, smanjujući rizik od iritacija.\r\n\r\nReal Barrier je posvećen pružanju rešenja za kožu koja je sklona suvoći i osetljivosti, fokusirajući se na jačanje njene prirodne zaštitne funkcije kroz napredne tehnologije i pažljivo odabrane sastojke.",
+      "parent": 0,
+      "count": 7,
+      "image": {
+        "id": 1110,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Real-Barrier.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Real-Barrier.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Real-Barrier.png 225w, https://kbeauty.rs/wp-content/uploads/2025/01/Real-Barrier-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/01/Real-Barrier-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/Real-Barrier-50x50.png 50w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "Real Barrier",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/real-barrier/"
+    },
+    {
+      "id": 910,
+      "name": "RiRe",
+      "slug": "rire",
+      "description": "RiRe je korejski brend koji se ističe u oblasti nege kože i dekorativne kozmetike, s posebnim naglaskom na inovativne i efektivne proizvode. Brend je poznat po svojoj posvećenosti kvalitetu i naučno potkrepljenim formulacijama koje kombinuju prirodne sastojke sa naprednom tehnologijom, pružajući korisnicima sigurne i efikasne proizvode. RiRe se ističe time što nudi proizvode koji su pogodniji za osetljive tipove kože, a istovremeno nude visoke performanse u pogledu hidratacije, obnavljanja i zaštite kože. Asortiman proizvoda obuhvata sve od ampula, seruma, tonika i krema do dekorativne kozmetike kao što su puderi, rumenila i maskare, sa ciljem da pomogne korisnicima da postignu besprekornu i prirodnu lepotu. Brend se trudi da svaki proizvod bude jednostavan za upotrebu, ali sa maksimalnim učinkom, što ga čini idealnim za svakodnevnu negu i šminkanje.",
+      "parent": 0,
+      "count": 4,
+      "image": {
+        "id": 11579,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited.webp",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited-300x300.webp",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited.webp 800w, https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited-300x300.webp 300w, https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited-150x150.webp 150w, https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited-768x768.webp 768w, https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited-50x50.webp 50w, https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited-100x100.webp 100w, https://kbeauty.rs/wp-content/uploads/2025/04/rire-lmching-group-limited-64x64.webp 64w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "name": "rire-lmching-group-limited",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/rire/"
+    },
+    {
+      "id": 415,
+      "name": "Rom&amp;nd",
+      "slug": "romand",
+      "description": "Rom&amp;nd je korejski brend šminke poznat po svojim visokokvalitetnim proizvodima koji naglašavaju prirodnu lepotu korisnika. Osnovan je uz saradnju sa poznatom korejskom influenserkom lepote Saeron Min, poznatom kao Gaeko. \r\n\r\nBrend se ističe svojim minimalističkim dizajnom i pažnjom prema detaljima, nudeći proizvode koji su jednostavni za upotrebu i pružaju dugotrajan efekat. Rom&amp;nd je stekao popularnost među ljubiteljima šminke zahvaljujući svojoj posvećenosti kvalitetu i inovacijama.",
+      "parent": 0,
+      "count": 75,
+      "image": {
+        "id": 1111,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Romand.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Romand.png",
+        "srcset": "",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "name": "Romand",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/romand/"
+    },
+    {
+      "id": 886,
+      "name": "Round Lab",
+      "slug": "round-lab",
+      "description": "Round Lab je korejski brend koji se fokusira na jednostavne, ali efikasne proizvode za negu kože, koristeći prirodne sastojke kao što su ekstrakti biljaka i minerali sa Jeju ostrva. Poznat po svojim minimalističkim formulacijama, Round Lab nudi proizvode koji pružaju duboku hidrataciju, umiruju kožu i poboljšavaju njenu teksturu. Brend se ističe po pažljivo odabranim, visokokvalitetnim sastojcima i proizvodima koji su pogodni za sve tipove kože, uključujući osetljivu.",
+      "parent": 0,
+      "count": 20,
+      "image": {
+        "id": 10084,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/03/ROUND-LAB.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/03/ROUND-LAB-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/03/ROUND-LAB.png 640w, https://kbeauty.rs/wp-content/uploads/2025/03/ROUND-LAB-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/03/ROUND-LAB-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/03/ROUND-LAB-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/03/ROUND-LAB-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/03/ROUND-LAB-64x64.png 64w",
+        "sizes": "(max-width: 640px) 100vw, 640px",
+        "name": "ROUND LAB",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/round-lab/"
+    },
+    {
+      "id": 416,
+      "name": "Rovectin",
+      "slug": "rovectin",
+      "description": "Rovectin je korejski brend za negu kože koji je prvobitno razvijen za pacijente obolele od raka, čija je koža bila oštećena hemoterapijom i zračenjem.\r\n\r\nNaziv &#8220;Rovectin&#8221; potiče od latinske reči &#8220;reverti&#8221;, što znači &#8220;vratiti se u prvobitno stanje&#8221;, što odražava misiju brenda da obnovi i revitalizuje kožu.\r\n\r\nNjihovi proizvodi su veganski, bez okrutnosti prema životinjama i koriste ekološki prihvatljivu ambalažu.\r\n\r\nRovectin je posvećen pružanju čistih, netoksičnih i održivih sastojaka kako bi pomogao koži da povrati svoju prirodnu barijeru i zdravlje.",
+      "parent": 0,
+      "count": 2,
+      "image": {
+        "id": 1112,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/ROVECTIN.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/ROVECTIN-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/ROVECTIN.png 400w, https://kbeauty.rs/wp-content/uploads/2025/01/ROVECTIN-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/ROVECTIN-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/ROVECTIN-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/ROVECTIN-100x100.png 100w",
+        "sizes": "(max-width: 400px) 100vw, 400px",
+        "name": "ROVECTIN",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/rovectin/"
+    },
+    {
+      "id": 891,
+      "name": "S.NATURE",
+      "slug": "s-nature",
+      "description": "S.NATURE je korejski brend koji se fokusira na prirodnu negu kože koristeći visokokvalitetne, biljne sastojke. Brend se ponosi korišćenjem ekoloških i inovativnih formulacija koje ne samo da hidratišu i hrane kožu, već i pomažu u obnavljanju i revitalizaciji, stvarajući zdraviji i blistaviji izgled kože. S.NATURE nudi proizvode koji odgovaraju svim tipovima kože, uključujući osetljivu, i specijalizovan je za proizvode koji poboljšavaju teksturu kože, pružajući dugoročnu negu i zaštitu.",
+      "parent": 0,
+      "count": 11,
+      "image": {
+        "id": 10165,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/03/S.NATURE.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/03/S.NATURE.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/03/S.NATURE.png 216w, https://kbeauty.rs/wp-content/uploads/2025/03/S.NATURE-64x7.png 64w",
+        "sizes": "(max-width: 216px) 100vw, 216px",
+        "name": "S.NATURE",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/s-nature/"
+    },
+    {
+      "id": 417,
+      "name": "SecretKey",
+      "slug": "secret-key",
+      "description": "Secret Key je korejski kozmetički brend osnovan 2006. godine od strane kompanije Zenpia. \r\n\r\nBrend kombinuje prirodne sastojke sa naučnim pristupom kako bi ponudio širok spektar proizvoda za negu kože, uključujući linije za hidrataciju, posvetljivanje i anti-age tretmane. Njihova filozofija se zasniva na korišćenju blagih, ali efikasnih formulacija koje su pogodne za različite tipove kože.",
+      "parent": 0,
+      "count": 2,
+      "image": {
+        "id": 2227,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/secretkey.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/secretkey-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/secretkey.png 400w, https://kbeauty.rs/wp-content/uploads/2025/01/secretkey-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/secretkey-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/secretkey-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/secretkey-100x100.png 100w",
+        "sizes": "(max-width: 400px) 100vw, 400px",
+        "name": "secretkey",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/secret-key/"
+    },
+    {
+      "id": 1301,
+      "name": "shaishaishai",
+      "slug": "shaishaishai",
+      "description": "Shaishaishai je korejski brend koji spaja kreativnu estetiku i inovativne formule, nudeći savremeni pristup nezi kože i šminki. Njihova filozofija zasniva se na vizuelnoj prepoznatljivosti, laganim teksturama i funkcionalnim sastojcima koji pružaju svežinu i jednostavnost u svakodnevnoj rutini. Brend je cenjen zbog modernog dizajna, prijatnih formula i proizvoda koji naglašavaju prirodnu lepotu. Shaishaishai kombinuje mladalačku energiju i praktičnost, stvarajući rutinu koja je efikasna, zabavna i vizuelno atraktivna.",
+      "parent": 0,
+      "count": 2,
+      "image": {
+        "id": 28119,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai.png 800w, https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/12/shaishaishai-64x64.png 64w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "name": "shaishaishai",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/shaishaishai/"
+    },
+    {
+      "id": 911,
+      "name": "Shiseido",
+      "slug": "shiseido",
+      "description": "Shiseido je japanski kozmetički gigant sa bogatom tradicijom i inovativnim pristupom lepoti.​ Osnovan 1872. godine u Tokiju, Shiseido je najstarija kozmetička kompanija na svetu. Njegova filozofija spaja umetnost i nauku, pružajući proizvode koji neguju spoljašnju lepotu i podstiču unutrašnju snagu. Shiseido nudi širok asortiman proizvoda, uključujući negu kože, šminku, negu tela, negu kose i parfeme. Njegovi proizvodi su dostupni u 88 zemalja i regiona, omogućavajući korisnicima širom sveta da iskuse japansku lepotu. Shiseido je posvećen pružanju visokokvalitetnih proizvoda koji spajaju tradiciju i inovaciju, negujući lepotu i samopouzdanje svojih korisnika.",
+      "parent": 0,
+      "count": 3,
+      "image": {
+        "id": 11581,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/04/shiseido.jpg",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/04/shiseido-300x300.jpg",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/04/shiseido.jpg 866w, https://kbeauty.rs/wp-content/uploads/2025/04/shiseido-300x225.jpg 300w, https://kbeauty.rs/wp-content/uploads/2025/04/shiseido-768x576.jpg 768w, https://kbeauty.rs/wp-content/uploads/2025/04/shiseido-64x48.jpg 64w",
+        "sizes": "(max-width: 866px) 100vw, 866px",
+        "name": "shiseido",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/shiseido/"
+    },
+    {
+      "id": 418,
+      "name": "Skin1004",
+      "slug": "skin1004",
+      "description": "Skin1004 je korejski kozmetički brend poznat po upotrebi prirodnih sastojaka, sa posebnim naglaskom na Centella Asiatica, biljku poznatu po svojim umirujućim i regenerativnim svojstvima. Njihova filozofija se temelji na jednostavnosti i efikasnosti, pružajući proizvode koji su pogodni za sve tipove kože, uključujući osetljivu. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući tonere, serume, kreme i sunčane kreme, koji su formulirani sa pažljivo odabranim prirodnim sastojcima. Njihovi proizvodi su veganski, cruelty-free i ne sadrže štetne aditive, što ih čini sigurnim za svakodnevnu upotrebu. \r\n\r\nSkin1004 se ističe posvećenostšću kvalitetu i efikasnosti, nudeći proizvode koji kombinuju naučno istraživanje sa praktičnom primenom, što ih čini pouzdanim izborom za one koji traže naprednu negu kože.",
+      "parent": 0,
+      "count": 51,
+      "image": {
+        "id": 1113,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/Skin1004.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/Skin1004-300x114.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/Skin1004.png 400w, https://kbeauty.rs/wp-content/uploads/2025/01/Skin1004-300x86.png 300w",
+        "sizes": "(max-width: 400px) 100vw, 400px",
+        "name": "Skin1004",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/skin1004/"
+    },
+    {
+      "id": 419,
+      "name": "Skinfood",
+      "slug": "skinfood",
+      "description": "Skinfood je korejski kozmetički brend osnovan 1957. godine, poznat po korišćenju hranljivih sastojaka iz hrane u svojim proizvodima za negu kože. Filozofija brenda &#8220;You are what you eat&#8221; naglašava verovanje da nutritivna hrana rezultira zdravom i lepom kožom. \r\n\r\nSkinfood koristi širok spektar prirodnih sastojaka, uključujući voće, povrće i druge prehrambene proizvode, kako bi pružio efikasnu negu kože. Njihove formulacije su jednostavne i bazirane na nutritivnoj moći hrane, pružajući jedinstvenu, prirodom inspirisanu negu koja odgovara svim tipovima kože. \r\n\r\nBrend je posvećen etičkom nabavljanju organskih proizvoda kad god je to moguće, osiguravajući visok kvalitet i efikasnost svojih proizvoda.",
+      "parent": 0,
+      "count": 17,
+      "image": {
+        "id": 1114,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/SKINFOOD.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/SKINFOOD-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/SKINFOOD.png 800w, https://kbeauty.rs/wp-content/uploads/2025/01/SKINFOOD-300x169.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/SKINFOOD-768x432.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/SKINFOOD-600x338.png 600w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "name": "SKINFOOD",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/skinfood/"
+    },
+    {
+      "id": 420,
+      "name": "SomeByMi",
+      "slug": "some-by-mi",
+      "description": "Some By Mi je korejski kozmetički brend koji se fokusira na korišćenje prirodnih sastojaka u kombinaciji sa inovativnim formulacijama kako bi pružio efikasna rešenja za negu kože. Naziv brenda potiče od korejske reči &#8220;mi&#8221;, što znači &#8220;lepota&#8221;, odražavajući njihovu posvećenost prirodnoj lepoti. \r\n\r\nFilozofija Some By Mi brenda temelji se na verovanju da prirodna lepota zaslužuje pažnju, te stoga koriste prirodne sastojke poput zelenog čaja, kamilice, šipka i ulja jojobe, poznatih po svojim antioksidativnim, umirujućim i hidratantnim svojstvima. \r\n\r\nSvi proizvodi su proizvedeni u Koreji, što osigurava visok standard kvaliteta i efikasnosti. \r\n\r\nSome By Mi je stekao popularnost zahvaljujući proizvodima koji kombinuju prirodne sastojke sa naučno dokazanim formulacijama, pružajući vidljive rezultate i poboljšanje zdravlja kože.",
+      "parent": 0,
+      "count": 28,
+      "image": {
+        "id": 1115,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/SOMEBYMI.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/SOMEBYMI-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/SOMEBYMI.png 1920w, https://kbeauty.rs/wp-content/uploads/2025/01/SOMEBYMI-1000x271.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/SOMEBYMI-300x81.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/SOMEBYMI-1024x277.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/SOMEBYMI-768x208.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/SOMEBYMI-1536x416.png 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "name": "SOMEBYMI",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/some-by-mi/"
+    },
+    {
+      "id": 740,
+      "name": "Sulwhasoo",
+      "slug": "sulwhasoo",
+      "description": "Sulwhasoo je premium korejski brend poznat po svojoj luksuznoj i inovativnoj nezi kože, koja kombinuje drevne korejske tradicije i savremene tehnologije. Specijalizovan za proizvode koji se baziraju na biljnim ekstraktima, Sulwhasoo koristi bogatstvo prirodnih sastojaka, poput ginsenga, kako bi pružio koži vrhunski anti-aging efekat, hidrataciju i revitalizaciju.\r\n\r\nBrend je razvijen u skladu sa principima korejske filozofije lepote, koja se fokusira na ravnotežu i dugoročne rezultate. Njihovi proizvodi, uključujući serume, kreme, tonere i maska, koriste naprednu tehnologiju koja poboljšava čvrstoću i elastičnost kože, dok istovremeno smanjuje vidljive znakove starenja i stresa.\r\n\r\nSulwhasoo je savršen izbor za sve koji traže luksuzne kozmetičke proizvode koji ne samo da neguju, već i duboko obnavljaju kožu, pružajući joj zdraviji i mladalački izgled.",
+      "parent": 0,
+      "count": 11,
+      "image": {
+        "id": 6677,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/02/Sulwhasoo.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/02/Sulwhasoo-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/02/Sulwhasoo.png 918w, https://kbeauty.rs/wp-content/uploads/2025/02/Sulwhasoo-300x162.png 300w, https://kbeauty.rs/wp-content/uploads/2025/02/Sulwhasoo-768x414.png 768w",
+        "sizes": "(max-width: 918px) 100vw, 918px",
+        "name": "Sulwhasoo",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/sulwhasoo/"
+    },
+    {
+      "id": 421,
+      "name": "Sungboon Editor",
+      "slug": "sungboon-editor",
+      "description": "Sungboon Editor je korejski brend za negu kože koji se fokusira na korišćenje visokokvalitetnih sastojaka kako bi pružio efikasna rešenja za različite kožne probleme. Njihova filozofija se temelji na pažljivom odabiru sastojaka koji imaju dokazanu efikasnost, sa ciljem postizanja vidljivih rezultata. \r\n\r\nBrend nudi proizvode koji se bave pitanjima poput proširenih pora, bora i opuštene kože, koristeći inovativne formulacije koje kombinuju prirodne ekstrakte sa naprednim tehnologijama. Njihov asortiman uključuje proizvode kao što su serumi, maske i tonici, koji su dizajnirani da poboljšaju teksturu kože i pruže joj zdraviji izgled.\r\n\r\nSungboon Editor je stekao priznanje na tržištu zbog svoje posvećenosti kvalitetu i efikasnosti, što ih čini prepoznatljivim brendom među ljubiteljima korejske kozmetike.",
+      "parent": 0,
+      "count": 8,
+      "image": {
+        "id": 1116,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/SUNGBOONEDITOR.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/SUNGBOONEDITOR-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/SUNGBOONEDITOR.png 400w, https://kbeauty.rs/wp-content/uploads/2025/01/SUNGBOONEDITOR-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/SUNGBOONEDITOR-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/SUNGBOONEDITOR-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/SUNGBOONEDITOR-100x100.png 100w",
+        "sizes": "(max-width: 400px) 100vw, 400px",
+        "name": "SUNGBOONEDITOR",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/sungboon-editor/"
+    },
+    {
+      "id": 1173,
+      "name": "tfit",
+      "slug": "tfit",
+      "description": "TFIT je korejski brend šminke koji naglašava inkluzivnost i transparentnost, razvijen da pruža visokokvalitetnu bazu za šminku uz dodatnu negu kože. Brend kombinuje dermatološku inovaciju i svakodnevnu lepote rutinu, nudeći proizvode koji su “makeup-meets-skincare”, što znači da šminka takođe neguje kožu. TFIT se ponosi širokim spektrom nijansi i formulacijama prilagođenim različitim tipovima kože, što ga čini prepoznatljivim izborom u modernoj K-beauty zajednici.",
+      "parent": 0,
+      "count": 3,
+      "image": {
+        "id": 22704,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/tfit.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/tfit-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/tfit.png 979w, https://kbeauty.rs/wp-content/uploads/2025/11/tfit-300x227.png 300w, https://kbeauty.rs/wp-content/uploads/2025/11/tfit-768x582.png 768w, https://kbeauty.rs/wp-content/uploads/2025/11/tfit-64x49.png 64w",
+        "sizes": "(max-width: 979px) 100vw, 979px",
+        "name": "tfit",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/tfit/"
+    },
+    {
+      "id": 976,
+      "name": "THANK YOU FARMER",
+      "slug": "thank-you-farmer",
+      "description": "Thank You Farmer je korejski kozmetički brend osnovan 2014. godine, poznat po svojoj filozofiji koja se oslanja na iskrenost, strpljenje i zahvalnost—vrednosti koje simbolizuju rad poštenog farmera. Brend teži postizanju prirodne ravnoteže kože kroz upotrebu biljnih sastojaka i nežnih, ali efikasnih formula, bez oslanjanja na brze rezultate ili agresivne metode. Njihov pristup &#8220;Skin Farming Solution&#8221; podrazumeva razvoj proizvoda koji jačaju prirodnu otpornost kože, koristeći bogate prirodne sastojke poput korejskog pirinča, Centella asiatice i biljnih ulja. Formule su pažljivo osmišljene da budu neiritirajuće i pogodne za sve tipove kože, uključujući i osetljivu.",
+      "parent": 0,
+      "count": 7,
+      "image": {
+        "id": 13682,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/05/THANK-YOU-FARMER.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/05/THANK-YOU-FARMER.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/05/THANK-YOU-FARMER.png 286w, https://kbeauty.rs/wp-content/uploads/2025/05/THANK-YOU-FARMER-64x6.png 64w",
+        "sizes": "(max-width: 286px) 100vw, 286px",
+        "name": "THANK YOU FARMER",
+        "alt": ""
+      },
+      "review_count": 2,
+      "permalink": "https://kbeauty.rs/brend/thank-you-farmer/"
+    },
+    {
+      "id": 422,
+      "name": "The Face Shop",
+      "slug": "the-face-shop",
+      "description": "The Face Shop je korejski kozmetički brend osnovan 2003. godine, poznat po svojoj filozofiji &#8220;Prirodna priča&#8221; (&#8220;Natural Story&#8221;). Brend se posvećuje korišćenju najfinijih prirodnih sastojaka u kombinaciji sa savremenom tehnologijom kako bi ponudio širok asortiman proizvoda za negu kože i šminku. \r\n\r\nBrend je posvećen ekološkoj odgovornosti, koristeći prirodne, organski uzgajane sastojke i ekološki prihvatljivo pakovanje. Njihova misija je pružiti proizvode koji kombinuju snagu prirode sa naprednom tehnologijom, omogućavajući korisnicima da postignu zdravu i lepu kožu.",
+      "parent": 0,
+      "count": 18,
+      "image": {
+        "id": 1117,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/THEFACESHOP.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/THEFACESHOP-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/THEFACESHOP.png 625w, https://kbeauty.rs/wp-content/uploads/2025/01/THEFACESHOP-300x231.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/THEFACESHOP-600x462.png 600w",
+        "sizes": "(max-width: 625px) 100vw, 625px",
+        "name": "THEFACESHOP",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/the-face-shop/"
+    },
+    {
+      "id": 423,
+      "name": "Tirtir",
+      "slug": "tirtir",
+      "description": "Tirtir je korejski brend lepote osnovan 2016. godine, poznat po svojim inovativnim proizvodima za negu kože i šminku. Brend je stekao popularnost u Japanu zahvaljujući svojim prepoznatljivim proizvodima, kao što je maska za lice sa crvenim ginsengom. \r\n\r\nTirtir se fokusira na stvaranje proizvoda koji kombinuju efikasnost i luksuz, koristeći pažljivo odabrane sastojke kako bi pružili optimalne rezultate. Njihova ponuda obuhvata širok spektar proizvoda, uključujući tonere, serume, kreme i šminku, sa ciljem postizanja zdrave i blistave kože.",
+      "parent": 0,
+      "count": 98,
+      "image": {
+        "id": 1118,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/TIRTIR.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/TIRTIR-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/TIRTIR.png 535w, https://kbeauty.rs/wp-content/uploads/2025/01/TIRTIR-300x169.png 300w",
+        "sizes": "(max-width: 535px) 100vw, 535px",
+        "name": "TIRTIR",
+        "alt": ""
+      },
+      "review_count": 1,
+      "permalink": "https://kbeauty.rs/brend/tirtir/"
+    },
+    {
+      "id": 424,
+      "name": "Tocobo",
+      "slug": "tocobo",
+      "description": "Tocobo je korejski brend posvećen stvaranju efikasnih proizvoda koji poboljšavaju unutrašnju lepotu. Njihova filozofija se temelji na &#8220;Jasnoći&#8221;, &#8220;Modernosti&#8221; i &#8220;Zadovoljstvu&#8221;, sa naglaskom na transparentnost sastojaka i usklađenost sa najnovijim trendovima lepote. \r\n\r\nBrend nudi širok asortiman proizvoda, uključujući proizvode za čišćenje, negu kože, zaštitu od sunca, negu usana i setove. Njihovi proizvodi su veganski i formulirani sa pažljivo odabranim sastojcima, kao što su kokosov glineni čistač, bio-vodena krema za sunce i gel za regiju oko očiju sa kolagenom. \r\n\r\nTocobo se ističe posvećenostšću inovacijama i izazivanju statusa quo u industriji lepote, stvarajući proizvode koji kombinuju moderni dizajn sa efikasnošću.",
+      "parent": 0,
+      "count": 31,
+      "image": {
+        "id": 1122,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/tocobo.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/tocobo-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/tocobo.png 1200w, https://kbeauty.rs/wp-content/uploads/2025/01/tocobo-1000x265.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/tocobo-300x80.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/tocobo-1024x271.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/tocobo-768x204.png 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "name": "tocobo",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/tocobo/"
+    },
+    {
+      "id": 425,
+      "name": "Too Cool For School",
+      "slug": "too-cool-for-school",
+      "description": "Too Cool For School je korejski kozmetički brend osnovan 2009. godine, poznat po svojoj kreativnoj i umetničkoj estetici. Brend nudi širok asortiman proizvoda za negu kože i šminku, uključujući popularne linije kao što su Egg Mousse, Art Class by Rodin i Caviar Lime. \r\n\r\nNjihova filozofija se temelji na spajanju umetnosti i nauke, stvarajući proizvode koji ne samo da pružaju efikasnu negu, već i estetski užitak. Pakovanja proizvoda često sadrže umetničke ilustracije i dizajn, što odražava njihov jedinstveni pristup. \r\n\r\nBrend je stekao međunarodnu popularnost i proizvodi su dostupni na različitim tržištima, uključujući SAD, Evropu i Aziju.",
+      "parent": 0,
+      "count": 18,
+      "image": {
+        "id": 1119,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/too-cool-for-school.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/too-cool-for-school.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/too-cool-for-school.png 225w, https://kbeauty.rs/wp-content/uploads/2025/01/too-cool-for-school-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/01/too-cool-for-school-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/too-cool-for-school-50x50.png 50w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "too cool for school",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/too-cool-for-school/"
+    },
+    {
+      "id": 1294,
+      "name": "Torriden",
+      "slug": "torriden",
+      "description": "Torriden je korejski skincare brend poznat po čistim, dermatološki razvijenim formulacijama koje intenzivno hidriraju, umiruju i jačaju barijeru kože. Njihova filozofija zasniva se na maksimalnoj efikasnosti uz minimalizam, sa fokusom na visokokoncentrovane aktivne sastojke koji daju vidljive rezultate bez iritacije. Brend je posebno cenjen zbog svojih laganih tekstura koje se brzo upijaju i pružaju dugotrajnu hidrataciju. Torriden predstavlja savremeni pristup nezi kože, spajajući nauku, jednostavnost i svakodnevnu upotrebljivost.",
+      "parent": 0,
+      "count": 18,
+      "image": {
+        "id": 28111,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/Torriden.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/Torriden-300x210.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/Torriden.png 1100w, https://kbeauty.rs/wp-content/uploads/2025/12/Torriden-300x57.png 300w, https://kbeauty.rs/wp-content/uploads/2025/12/Torriden-1024x195.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/12/Torriden-768x147.png 768w, https://kbeauty.rs/wp-content/uploads/2025/12/Torriden-1000x191.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/12/Torriden-64x12.png 64w",
+        "sizes": "(max-width: 1100px) 100vw, 1100px",
+        "name": "Torriden",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/torriden/"
+    },
+    {
+      "id": 426,
+      "name": "Unleashia",
+      "slug": "unleashia",
+      "description": "Unleashia je korejski brend šminke posvećen stvaranju proizvoda koji omogućavaju korisnicima da izraze svoju kreativnost i otkriju svoju pravu lepotu. Brend se fokusira na proizvode sa visokim sjajem, kao što su palete senki sa gliterima i sjajni balzami za usne, koji pomažu korisnicima da postignu izražajan i blistav izgled. \r\n\r\nUnleashia je član PETA-e, što znači da su njihovi proizvodi veganski i nisu testirani na životinjama. Brend se takođe trudi da njegovi proizvodi budu ekološki prihvatljivi, koristeći biorazgradive materijale i ekološki prihvatljivo pakovanje.",
+      "parent": 0,
+      "count": 17,
+      "image": {
+        "id": 1120,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA.png 2000w, https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-300x300.png 300w, https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-1000x1000.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-1024x1024.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-768x768.png 768w, https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-1536x1536.png 1536w, https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/01/UNLEASHIA-100x100.png 100w",
+        "sizes": "(max-width: 2000px) 100vw, 2000px",
+        "name": "UNLEASHIA",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/unleashia/"
+    },
+    {
+      "id": 704,
+      "name": "Unove",
+      "slug": "unove",
+      "description": "Unove je korejski brend za negu kose koji se fokusira na pružanje izuzetne mekoće i elegantnih mirisa kroz svoje proizvode. Njihova filozofija je da svaki proizvod doprinosi stvaranju jedinstvene atmosfere, naglašavajući prirodnu lepotu i zdravlje kose. Proizvodi Unove-a uključuju tretmane, šampone, esencije, ulja, proizvode za stilizovanje i parfeme, koji su pažljivo formulirani kako bi pružili optimalnu negu i zaštitu kosi. Kroz posvećenost kvalitetu i inovaciji, Unove nudi proizvode koji ne samo da neguju kosu, već i obogaćuju svakodnevnu rutinu nege kose, pružajući luksuzno iskustvo.",
+      "parent": 0,
+      "count": 5,
+      "image": {
+        "id": 6680,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/02/Unove.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/02/Unove-300x300.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/02/Unove.png 2560w, https://kbeauty.rs/wp-content/uploads/2025/02/Unove-1000x218.png 1000w, https://kbeauty.rs/wp-content/uploads/2025/02/Unove-300x65.png 300w, https://kbeauty.rs/wp-content/uploads/2025/02/Unove-1024x223.png 1024w, https://kbeauty.rs/wp-content/uploads/2025/02/Unove-768x167.png 768w, https://kbeauty.rs/wp-content/uploads/2025/02/Unove-1536x334.png 1536w, https://kbeauty.rs/wp-content/uploads/2025/02/Unove-2048x446.png 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "name": "Unove",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/unove/"
+    },
+    {
+      "id": 427,
+      "name": "VT Cosmetics",
+      "slug": "vt-cosmetics",
+      "description": "VT Cosmetics je korejski kozmetički brend poznat po spajanju prirodnih sastojaka sa naprednom tehnologijom, stvarajući proizvode koji kombinuju efikasnost i stil. Osnovan je 2010. godine kao brend za oralnu negu, a kasnije je proširio svoju ponudu na proizvode za negu kože i šminku.\r\n\r\nBrend je stekao međunarodnu popularnost zahvaljujući saradnjama sa poznatim ličnostima, uključujući i K-pop grupu BTS, što je dodatno povećalo njegovu prepoznatljivost na globalnom tržištu.\r\n\r\nBrend je posvećen inovacijama u industriji lepote, kombinujući prirodne sastojke sa naprednom tehnologijom kako bi stvorio proizvode koji ne samo da pružaju efikasnu negu, već i estetski užitak.",
+      "parent": 0,
+      "count": 43,
+      "image": {
+        "id": 1121,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/01/VT-Cosmetics.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/01/VT-Cosmetics-300x92.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/01/VT-Cosmetics.png 549w, https://kbeauty.rs/wp-content/uploads/2025/01/VT-Cosmetics-300x50.png 300w",
+        "sizes": "(max-width: 549px) 100vw, 549px",
+        "name": "VT Cosmetics",
+        "alt": ""
+      },
+      "review_count": 2,
+      "permalink": "https://kbeauty.rs/brend/vt-cosmetics/"
+    },
+    {
+      "id": 1258,
+      "name": "Whipped",
+      "slug": "whipped",
+      "description": "Whipped je korejski brend koji naglašava nežnu, svakodnevnu negu kože kroz lagane, umirujuće i hidratantne formule. Fokusiran je na jednostavne, čiste sastojke koji podržavaju zdrav izgled kože i jačaju njenu prirodnu barijeru. Formulacije su pažljivo razvijene kako bi odgovarale osetljivoj i reaktivnoj koži, bez teških ili iritirajućih elemenata. Whipped stavlja akcenat na prijatan osećaj na koži, minimalizam i pouzdanu efikasnost.",
+      "parent": 0,
+      "count": 6,
+      "image": {
+        "id": 24798,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/11/Whipped.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/11/Whipped-300x65.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/11/Whipped.png 405w, https://kbeauty.rs/wp-content/uploads/2025/11/Whipped-300x48.png 300w, https://kbeauty.rs/wp-content/uploads/2025/11/Whipped-64x10.png 64w",
+        "sizes": "(max-width: 405px) 100vw, 405px",
+        "name": "Whipped",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/whipped/"
+    },
+    {
+      "id": 1259,
+      "name": "XIXI",
+      "slug": "xixi",
+      "description": "XIXI je korejski brend koji se fokusira na modernu i praktičnu dekorativnu kozmetiku, nudeći proizvode za šminku i profesionalne četkice jednostavne za korišćenje. Brend kombinuje savremeni dizajn, intuitivne formule i pristupačan pristup lepoti, idealan za svakodnevno ulepšavanje. Poseban akcenat stavlja na čiste linije, lagane teksture i lako postizanje urednog, negovanog izgleda. Xixi je poznat po alatima i šminki koja pruža stabilan učinak čak i uz brzu primenu.",
+      "parent": 0,
+      "count": 2,
+      "image": null,
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/xixi/"
+    },
+    {
+      "id": 1302,
+      "name": "ZEROID",
+      "slug": "zeroid",
+      "description": "Zeroid je korejski dermokozmetički brend razvijen za osetljivu, suvu i narušenu kožu kojoj je potrebna medicinski inspirisana, ciljano formulisana nega. Njihove formule koriste barijerne lipide, ceramide i dermatološki proverene sastojke koji obnavljaju vlagu, jačaju kožnu barijeru i umiruju iritacije. Brend je poznat po visokoj toleranciji i stabilnim formulacijama koje pružaju dugotrajne rezultate bez opterećivanja kože. Zeroid predstavlja spoj dermatološke ekspertize i svakodnevne nege namenjene koži sklonoj crvenilu, suvoći i osetljivosti.",
+      "parent": 0,
+      "count": 2,
+      "image": {
+        "id": 28120,
+        "src": "https://kbeauty.rs/wp-content/uploads/2025/12/ZEROID.png",
+        "thumbnail": "https://kbeauty.rs/wp-content/uploads/2025/12/ZEROID.png",
+        "srcset": "https://kbeauty.rs/wp-content/uploads/2025/12/ZEROID.png 225w, https://kbeauty.rs/wp-content/uploads/2025/12/ZEROID-150x150.png 150w, https://kbeauty.rs/wp-content/uploads/2025/12/ZEROID-50x50.png 50w, https://kbeauty.rs/wp-content/uploads/2025/12/ZEROID-100x100.png 100w, https://kbeauty.rs/wp-content/uploads/2025/12/ZEROID-64x64.png 64w",
+        "sizes": "(max-width: 225px) 100vw, 225px",
+        "name": "ZEROID",
+        "alt": ""
+      },
+      "review_count": 0,
+      "permalink": "https://kbeauty.rs/brend/zeroid/"
+    }
+  ]

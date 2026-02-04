@@ -1,0 +1,641 @@
+[
+    {
+      "id": 21,
+      "name": "Atopična koža",
+      "taxonomy": "pa_atopicna-koza",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 58,
+      "name": "Boja",
+      "taxonomy": "pa_boja",
+      "type": "color",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 219
+    },
+    {
+      "id": 4,
+      "name": "Brend",
+      "taxonomy": "pa_brend",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 89
+    },
+    {
+      "id": 12,
+      "name": "Clean",
+      "taxonomy": "pa_clean",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 62,
+      "name": "Color family",
+      "taxonomy": "pa_color-family",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 15
+    },
+    {
+      "id": 10,
+      "name": "Cruelty free",
+      "taxonomy": "pa_cruelty-free",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 43,
+      "name": "Dewy finish",
+      "taxonomy": "pa_dewy-finish",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 27,
+      "name": "dobro za : akne",
+      "taxonomy": "pa_dobro-za-akne",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 29,
+      "name": "dobro za: anti-aging",
+      "taxonomy": "pa_dobro-za-anti-aging",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 26,
+      "name": "dobro za: barijeru kože",
+      "taxonomy": "pa_dobro-za-barijeru-koze",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 24,
+      "name": "dobro za: crvenilo",
+      "taxonomy": "pa_dobro-za-crvenilo",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 38,
+      "name": "dobro za: dubinsko čišćenje",
+      "taxonomy": "pa_dobro-za-dubisnko-ciscenje",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 37,
+      "name": "dobro za: eksfolijaciju",
+      "taxonomy": "pa_dobro-za-eksfolijaciju",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 36,
+      "name": "dobro za: elastičnost kože",
+      "taxonomy": "pa_dobro-za-elasticnost-koze",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 35,
+      "name": "dobro za: glass skin efekat",
+      "taxonomy": "pa_dobro-za-glass-skin-efekat",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 22,
+      "name": "dobro za: hidrataciju",
+      "taxonomy": "pa_dobro-za-hidrataciju",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 28,
+      "name": "dobro za: hiperpigmetnaciju",
+      "taxonomy": "pa_dobro-za-hiperpigmetnaciju",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 25,
+      "name": "dobro za: iritaciju",
+      "taxonomy": "pa_dobro-za-iritaciju",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 65,
+      "name": "dobro za : kontrolu sebuma",
+      "taxonomy": "pa_dobro-za-kontrolu-sebuma",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 39,
+      "name": "dobro za: lifting efekat",
+      "taxonomy": "pa_dobro-za-lifting-efekat",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 32,
+      "name": "dobro za: otečenost",
+      "taxonomy": "pa_dobro-za-otecenost",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 66,
+      "name": "dobro za: regeneraciju kože",
+      "taxonomy": "pa_dobro-za-regeneraciju-koze",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 30,
+      "name": "dobro za: smanjenje bora",
+      "taxonomy": "pa_dobro-za-smanjenje-bora",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 31,
+      "name": "dobro za: tamne podočnjake",
+      "taxonomy": "pa_dobro-za-tamne-podocnjake",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 33,
+      "name": "dobro za: teksturu kože",
+      "taxonomy": "pa_dobro-za-teksturu-koze",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 23,
+      "name": "dobro za: ujednačavanje tena",
+      "taxonomy": "pa_dobro-za-ujednacavanje-tena",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 34,
+      "name": "dobro za: zatezanje pora",
+      "taxonomy": "pa_dobro-za-zatezanje-pora",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 51,
+      "name": "Dugotrajno",
+      "taxonomy": "pa_dugotrajno",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 73,
+      "name": "filter: balzam",
+      "taxonomy": "pa_filter-balzam",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 74,
+      "name": "filter: gel za umivanje",
+      "taxonomy": "pa_filter-gel-za-umivanje",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 71,
+      "name": "filter: hemijski",
+      "taxonomy": "pa_filter-hemijski",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 70,
+      "name": "filter: hibridni",
+      "taxonomy": "pa_filter-hibridni",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 72,
+      "name": "filter: mineralni",
+      "taxonomy": "pa_filter-mineralni",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 75,
+      "name": "filter: pena za umivanje",
+      "taxonomy": "pa_filter-pena-za-umivanje",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 76,
+      "name": "filter: uljana umivalica",
+      "taxonomy": "pa_filter-uljana-umivalica",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 13,
+      "name": "Fragrance free",
+      "taxonomy": "pa_fragrance-free",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 2
+    },
+    {
+      "id": 40,
+      "name": "Glavni sastojak",
+      "taxonomy": "pa_glavni-sastojak",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 215
+    },
+    {
+      "id": 60,
+      "name": "Glavni sastojak 2",
+      "taxonomy": "pa_glavni-sastojak-2",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 83
+    },
+    {
+      "id": 61,
+      "name": "Glavni sastojak 3",
+      "taxonomy": "pa_glavni-sastojak-3",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 52
+    },
+    {
+      "id": 42,
+      "name": "Glossy finish",
+      "taxonomy": "pa_glossy-finish",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 3
+    },
+    {
+      "id": 9,
+      "name": "Klinički testirano",
+      "taxonomy": "pa_klinicki-testirano",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 17,
+      "name": "Kombinovana koža",
+      "taxonomy": "pa_kombinovana-koza",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 67,
+      "name": "Kontrola sebuma",
+      "taxonomy": "pa_kontrola-sebuma",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": true,
+      "count": 1
+    },
+    {
+      "id": 56,
+      "name": "Kovrdžava kosa",
+      "taxonomy": "pa_kovrdzava-kosa",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 46,
+      "name": "Kremasta tekstura",
+      "taxonomy": "pa_kremasta-tekstura",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 45,
+      "name": "Lagana tekstura",
+      "taxonomy": "pa_lagana-tekstura",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 48,
+      "name": "Lako se blenda",
+      "taxonomy": "pa_lako-se-blenda",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 15,
+      "name": "Masna koža",
+      "taxonomy": "pa_masna-koza",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 41,
+      "name": "Matt finish",
+      "taxonomy": "pa_matt-finish",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 5
+    },
+    {
+      "id": 8,
+      "name": "Multiuse",
+      "taxonomy": "pa_multiuse",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 47,
+      "name": "Nadogradiv",
+      "taxonomy": "pa_nadogradiv",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 49,
+      "name": "Ne trusi se",
+      "taxonomy": "pa_ne-trusi-se",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 16,
+      "name": "Normalna koža",
+      "taxonomy": "pa_normalna-koza",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 2
+    },
+    {
+      "id": 57,
+      "name": "Olakšava raščešljavanje",
+      "taxonomy": "pa_olaksava-rascesljavanje",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 55,
+      "name": "Opadanje kose",
+      "taxonomy": "pa_opadanje-kose",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 19,
+      "name": "Osetljiva koža",
+      "taxonomy": "pa_osetljiva-koza",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 6,
+      "name": "Pakovanje",
+      "taxonomy": "pa_pakovanje",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 126
+    },
+    {
+      "id": 69,
+      "name": "Pogodno za decu",
+      "taxonomy": "pa_pogodno-za-decu",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": true,
+      "count": 1
+    },
+    {
+      "id": 63,
+      "name": "Povećava elastičnost i sjaj kose",
+      "taxonomy": "pa_povecava_elasticnost",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 0
+    },
+    {
+      "id": 53,
+      "name": "Prirodni sjaj",
+      "taxonomy": "pa_prirodni-sjaj",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 68,
+      "name": "Regeneracija kože",
+      "taxonomy": "pa_regeneracija-koze",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": true,
+      "count": 1
+    },
+    {
+      "id": 54,
+      "name": "Suva kosa",
+      "taxonomy": "pa_suva-kosa",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 14,
+      "name": "Suva koža",
+      "taxonomy": "pa_suva-koza",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 18,
+      "name": "Svi tipovi kože",
+      "taxonomy": "pa_svi-tipovi-koze",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 7,
+      "name": "Tip",
+      "taxonomy": "pa_tip",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 50
+    },
+    {
+      "id": 59,
+      "name": "dobro za: zaštitu od UV zračenja",
+      "taxonomy": "pa_uv_zranje",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 0
+    },
+    {
+      "id": 11,
+      "name": "Vegan",
+      "taxonomy": "pa_vegan",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 44,
+      "name": "Velvet finish",
+      "taxonomy": "pa_velvet-finish",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 50,
+      "name": "Visoko pigmentovano",
+      "taxonomy": "pa_visoko-pigmentovano",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 52,
+      "name": "Vodootporno",
+      "taxonomy": "pa_vodootporno",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    },
+    {
+      "id": 20,
+      "name": "Zrela koža",
+      "taxonomy": "pa_zrela-koza",
+      "type": "select",
+      "order": "menu_order",
+      "has_archives": false,
+      "count": 1
+    }
+  ]
